@@ -1,9 +1,16 @@
 {
   "name": "mappenwerk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dein Bewerbungs-Arbeitsplatz: geführtes Onboarding, Stellensuche mit Bewertung, Anschreiben in deinem Stil und fertige Bewerbungsmappen als PDF. Nichts wird automatisch versendet.",
   "author": {
     "name": "Marius Wagner"
   },
-  "keywords": ["bewerbung", "jobsuche", "anschreiben", "lebenslauf", "deutsch"]
+  "license": "MIT",
+  "keywords": [
+    "bewerbung",
+    "jobsuche",
+    "anschreiben",
+    "lebenslauf",
+    "deutsch"
+  ]
 }

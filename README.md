@@ -46,6 +46,18 @@ Du kannst jederzeit unterbrechen. Im nächsten Chat mit demselben Ordner geht es
 
 Für jede gewählte Stelle landet die fertige Mappe in `fertig/`.
 
+## Was Mappenwerk aus dem Internet lädt
+Mappenwerk arbeitet mit den Dateien in deinem Ordner. Ein paar Dinge holt es dafür aus dem Netz, und zwar nur diese:
+
+| Was | Woher | Wann und wozu |
+|---|---|---|
+| Python-Pakete `weasyprint`, `pypdf`, `pdfplumber`, `python-docx`, `fonttools` und das Programmpaket `poppler-utils` | PyPI bzw. die Paketquellen der Arbeitsumgebung | im Onboarding (S1) und beim Bau einer Mappe, falls sie fehlen; zum Lesen deiner Unterlagen und zum Erzeugen der PDF. Installiert wird in Claudes Arbeitsumgebung, nicht auf deinem Rechner. |
+| Schriften (nur frei lizenziert: OFL, Apache, UFL) | Google Fonts, über `raw.githubusercontent.com/google/fonts` (Skript `werkzeuge/schrift_laden.py`) | nach deiner Designwahl (S5) bzw. wenn eine Schrift aus deinem Design fehlt. Die Schriften und ihre Lizenzdateien landen in `fonts/` in deinem Ordner. |
+| Webseiten über die Websuche von Claude | öffentliche Seiten | Recherche zu Gestaltung im Zielmarkt (S5), Original-Link zu einer Stellenanzeige (`stellen-scan`), Website und Karriereseite der Firma für das Anschreiben (`bewerbung-schreiben`). Es werden nur Seiten gelesen, nichts abgeschickt. |
+| Daten aus verbundenen Apps (z. B. Indeed, Gmail, Google Drive, Trello) | über die Konnektoren, die **du** in Claude verbindest | nur, wenn du sie am Ende des Onboarding (S10) oder später ausdrücklich verbunden hast. E-Mails werden nur als Entwurf angelegt, nie gesendet. |
+
+Deine Unterlagen werden nirgendwohin hochgeladen. Sie bleiben in deinem Ordner und werden nur zur Bearbeitung in Claude eingelesen.
+
 ## Was wo liegt
 | Wo | Was |
 |---|---|
@@ -56,3 +68,6 @@ Bei einem Plugin-Update werden in deinem Ordner nur die Systemdateien erneuert (
 
 ## Feedback
 Anmerkungen und Kritik sind immer willkommen, als GitHub-Issue oder direkt per Nachricht.
+
+## Lizenz
+MIT, siehe [LICENSE](LICENSE). Du darfst Mappenwerk frei nutzen, verändern und weitergeben, solange der Lizenzhinweis erhalten bleibt.
