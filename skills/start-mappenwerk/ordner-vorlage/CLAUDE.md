@@ -5,7 +5,7 @@ Dieser Ordner ist der Arbeitsplatz für Bewerbungen. Claude sucht Stellen, bewer
 Die Logik kommt aus dem Plugin `mappenwerk` (Skills `start-mappenwerk`, `onboarding`, `stellen-scan`, `bewerbung-schreiben`, `mappe-bauen`, `pool-pflegen`). Dieser Ordner enthält die Daten des Nutzers und die Werkzeuge. `CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py` und `config/version.txt` werden bei Plugin-Updates vom Skill `start-mappenwerk` überschrieben und nicht von Hand geändert.
 
 ## Regel 0: Status prüfen (vor jeder Aufgabe)
-Ist der Arbeitsordner (Standard: `Mappenwerk`) in diesem Chat nicht verbunden: den Nutzer bitten, ihn über „+“ → „Ordner hinzufügen“ zu verbinden, und warten.
+Ist der Arbeitsordner (Standard: `Dokumente/Mappenwerk`) in diesem Chat nicht verbunden: Skill `start-mappenwerk` ausführen. Er fragt den Zugriff auf den Ordner selbst an oder erklärt, wie der Nutzer ihn verbindet.
 
 Einmal pro Chat zuerst den Skill `start-mappenwerk` des Plugins ausführen (prüft Struktur und Version). Ist das Plugin nicht installiert: dem Nutzer sagen, dass das Plugin `mappenwerk` installiert sein muss, und mit dem Ordner so weit wie möglich arbeiten.
 

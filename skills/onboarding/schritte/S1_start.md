@@ -2,7 +2,7 @@
 
 Ziel: Ordner, Struktur und Technik sind bereit, und der Nutzer weiß, was ihn erwartet. **In diesem Schritt werden keine Schriften geladen** (die kommen erst nach der Designwahl in S5) und **keine Konnektoren abgefragt** (die kommen in S10, wenn die erste Bewerbung steht).
 
-1. Den verbundenen Ordner prüfen (Inhalt auflisten). Fehlt er: den Nutzer bitten, über „+“ → „Ordner hinzufügen“ den Arbeitsordner zu verbinden, und warten. → `ordner_verbunden`
+1. Den Arbeitsordner prüfen (Inhalt auflisten). Fehlt er: Skill `start-mappenwerk` Abschnitt 1 ausführen (Ordner finden, anfragen oder anlegen) und erst danach weitermachen. → `ordner_verbunden`
 2. Struktur prüfen. Die Einrichtung macht der Skill `start-mappenwerk` aus der Ordner-Vorlage des Plugins. Fehlt trotzdem etwas laut `CLAUDE.md`: `start-mappenwerk` erneut ausführen, nichts von Hand nachbauen. `fonts/` bleibt leer. → `struktur_vollstaendig`
 3. In der Arbeitsumgebung `weasyprint`, `pypdf`, `pdfplumber`, `python-docx`, `fonttools` und `poppler-utils` prüfen und fehlende installieren. Test: ein kleines HTML zu PDF rendern. Prüfen, ob Schriften ladbar sind: `python3 werkzeuge/schrift_laden.py --pruefen "Source Sans 3"`. Klappt das nicht, mit `punkt S1 "Schriften nicht ladbar: <Grund>"` notieren; S5 schlägt dann nur Schriften vor, die der Nutzer als Datei liefern kann. → `technik_bereit`
 4. Eine Nachricht an den Nutzer:
