@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "onboarding": "offen",
+  "aktueller_schritt": "S1",
+  "schritte": [
+    {
+      "id": "S1",
+      "name": "Start & Technik",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "ordner_verbunden": false,
+        "struktur_vollstaendig": false,
+        "technik_bereit": false,
+        "system_erklaert": false
+      },
+      "optional": [],
+      "wirkt_auf": [],
+      "ergebnisse": [],
+      "offene_punkte": []
+    },
+    {
+      "id": "S2",
+      "name": "Unterlagen",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "lebenslauf_geklaert": false,
+        "nachweis_vorhanden": false,
+        "weitere_abgefragt": false,
+        "design_referenz_abgefragt": false,
+        "inventar_bestaetigt": false
+      },
+      "optional": [
+        "nachweis_vorhanden"
+      ],
+      "wirkt_auf": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S9",
+        "S10"
+      ],
+      "ergebnisse": [
+        "basis/unterlagen/"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S3",
+      "name": "Wissenspool & Lebenslauf",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "alle_dateien_gelesen": false,
+        "wissenspool_erstellt": false,
+        "lebenslauf_aufgebaut": false,
+        "lebenslauf_bestaetigt": false,
+        "lebenslauf_master_erstellt": false,
+        "widersprueche_notiert": false,
+        "bilanz_gezeigt": false
+      },
+      "optional": [
+        "lebenslauf_aufgebaut",
+        "lebenslauf_bestaetigt"
+      ],
+      "wirkt_auf": [
+        "S4",
+        "S5",
+        "S9",
+        "S10"
+      ],
+      "ergebnisse": [
+        "basis/wissenspool.md",
+        "basis/lebenslauf.md"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S4",
+      "name": "Ergänzungen & Zielprofil",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "widersprueche_geklaert": false,
+        "zielprofil_bestaetigt": false,
+        "luecken_abgefragt": false,
+        "persoenlichkeit_abgefragt": false,
+        "persoenliches_abgefragt": false,
+        "anhaenge_festgelegt": false,
+        "profil_gespeichert": false,
+        "pool_aktualisiert": false
+      },
+      "optional": [],
+      "wirkt_auf": [
+        "S5",
+        "S7",
+        "S9",
+        "S10"
+      ],
+      "ergebnisse": [
+        "basis/profil.md",
+        "basis/wissenspool.md",
+        "basis/lebenslauf.md"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S5",
+      "name": "Design",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "ausgangslage_erfasst": false,
+        "markt_recherchiert": false,
+        "aufbau_gewaehlt": false,
+        "richtungen_abgeleitet": false,
+        "entwuerfe_erstellt": false,
+        "vergleich_gezeigt": false,
+        "design_gewaehlt": false,
+        "schriften_abgelegt": false,
+        "design_gespeichert": false
+      },
+      "optional": [],
+      "wirkt_auf": [
+        "S9",
+        "S10"
+      ],
+      "ergebnisse": [
+        "arbeit/_design/markt-recherche.md",
+        "basis/design.json",
+        "fonts/"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S6",
+      "name": "Schreibstil",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "weg_gewaehlt": false,
+        "probe_gezeigt": false,
+        "stil_gewaehlt": false,
+        "sperrliste_abgefragt": false,
+        "stil_gespeichert": false
+      },
+      "optional": [],
+      "wirkt_auf": [
+        "S7",
+        "S9",
+        "S10"
+      ],
+      "ergebnisse": [
+        "basis/stil.md"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S7",
+      "name": "Anschreiben-Framework",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "bloecke_abgefragt": false,
+        "feste_saetze_geklaert": false,
+        "framework_probe_gezeigt": false,
+        "framework_bestaetigt": false,
+        "framework_gespeichert": false
+      },
+      "optional": [],
+      "wirkt_auf": [
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "ergebnisse": [
+        "basis/anschreiben-framework.md"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S8",
+      "name": "Probelauf",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "probestelle_erstellt": false,
+        "bewertung_erstellt": false,
+        "texte_erstellt": false,
+        "aehnlichkeit_geprueft": false,
+        "mappe_erstellt": false,
+        "mappe_geprueft": false,
+        "mappe_gesendet": false
+      },
+      "optional": [],
+      "wirkt_auf": [
+        "S9"
+      ],
+      "ergebnisse": [
+        "arbeit/PROBE_*/",
+        "fertig/PROBE_*.pdf"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S9",
+      "name": "Feinschliff",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "feedback_eingeholt": false,
+        "aenderungen_gespeichert": false,
+        "nutzer_freigabe": false,
+        "referenz_gespeichert": false
+      },
+      "optional": [],
+      "wirkt_auf": [],
+      "ergebnisse": [
+        "basis/anschreiben-referenz.md"
+      ],
+      "offene_punkte": []
+    },
+    {
+      "id": "S10",
+      "name": "Konnektoren & Abschluss",
+      "status": "offen",
+      "begonnen": null,
+      "abgeschlossen": null,
+      "kriterien": {
+        "dateien_vollstaendig": false,
+        "konnektoren_abgefragt": false,
+        "zusammenfassung_gezeigt": false,
+        "planung_angeboten": false
+      },
+      "optional": [],
+      "wirkt_auf": [],
+      "ergebnisse": [
+        "basis/profil.md"
+      ],
+      "offene_punkte": []
+    }
+  ],
+  "verlauf": [],
+  "zuletzt_geaendert": null
+}

@@ -1,0 +1,46 @@
+# Profil [Vorname Nachname]
+
+## Kontakt (Kopf der Mappe)
+- Name:
+- Ort (Kontaktzeile):
+- Telefon:
+- E-Mail:
+- LinkedIn / Website (optional):
+- Foto: basis/unterlagen/[Datei] | kein Foto
+
+## Zielprofil
+- Rollen, Priorität 1:
+- Rollen, Priorität 2:
+- Level: [Einstieg · Professional · Senior · Lead]
+- Arbeitsmodell: [Vollzeit · Teilzeit möglich · Befristung möglich]
+- Region: [Ort] und Umgebung (bis ca. [N] km) · remote in [Land]: ja/nein
+- Ausschluss (Titel/Rollen/Branchen/Unternehmensarten):
+- Sprache der Bewerbungen: Deutsch · Englisch, wenn Anzeige englisch
+
+## Branchen (für die Bewertung)
+- Stark (10 Punkte):
+- Mittel (5 Punkte):
+- Sonst: 0 Punkte
+
+## Suchbegriffe (für stellen-scan)
+- [8–12 Begriffe, abgeleitet aus den Zielrollen]
+
+## Schwellen (Orientierung für die Auswahlliste, kein Ausschluss)
+- empfohlen: ab 75
+- beobachten: 60–74
+- unter Schwelle: unter 60 (eingeklappt gezeigt; wählbar im Abweichungsmodus)
+- Stellen unter der Schwelle immer offen zeigen: nein
+
+## Anhänge (Reihenfolge in der Mappe, unverändert angehängt)
+1. basis/unterlagen/[Datei].pdf
+2. …
+
+## Konnektoren (Stand aus S10; bis dahin „noch nicht abgefragt“)
+- Indeed: verbunden | gewünscht, noch nicht verbunden | nein
+- Weitere Jobquellen (z. B. LinkedIn, StepStone, Arbeitsagentur): …
+- E-Mail-Entwürfe: [Gmail/Outlook] | nein
+- Ablage und Kalender: [Google Drive/Google Kalender/OneDrive] | nein
+- Tracker: [Trello/Notion] | nein
+
+## Nie verwenden
+- [Inhalte, die der Nutzer ausdrücklich ausschließt]

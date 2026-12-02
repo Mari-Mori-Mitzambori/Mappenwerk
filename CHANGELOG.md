@@ -1,0 +1,12 @@
+# Version 1.0.0 (02.12.2026)
+
+Neuer Startpunkt von Mappenwerk. Frühere Testversionen (bis 3.1.3) sind damit abgelöst. Arbeitsordner aus der Testphase werden nicht weitergeführt; der Skill `start-mappenwerk` empfiehlt dafür einen neuen leeren Ordner.
+
+## Was Mappenwerk kann
+- `/start-mappenwerk` (oder „Start Mappenwerk“) richtet einen leeren Arbeitsordner ein und führt durch das Onboarding in 10 Schritten.
+- Stellensuche und Bewertung gegen den Wissenspool, Auswahlliste, angepasster Lebenslauf und Anschreiben nach persönlichem Framework, fertige Mappe als ATS-lesbare PDF. Nichts wird automatisch versendet.
+
+## Neu gegenüber der Testphase
+- **Lebenslauf vorhanden oder aufbauen (S2, S3):** Zu Beginn fragt Claude, ob es einen Lebenslauf gibt (vorhanden · veraltet/unvollständig · noch keiner). Ohne Lebenslauf rekonstruiert Claude ihn aus den Dokumenten und ergänzt ihn im Interview, Frage für Frage. Jede Antwort landet gleichzeitig im Wissenspool. Bei vorhandenem Lebenslauf entfällt dieser Teil. Ein Nachweis ist nur noch Pflicht, wenn es einen gibt.
+- **Konnektoren am Ende (S10):** Indeed, weitere Jobquellen wie LinkedIn, E-Mail (Gmail/Outlook), Ablage und Kalender (Google Drive/Kalender, OneDrive) und Tracker werden erst abgefragt, wenn die erste Bewerbung steht. S1 heißt jetzt „Start & Technik“.
+- **Design aus einer Marktrecherche (S5):** Pflichtrecherche zu Konventionen im Zielland, Erwartungen in Branche und Rolle, aktuellen Trends, dem Erscheinungsbild typischer Zielarbeitgeber und dem Level. Daraus entstehen drei eigenständige Designrichtungen mit Namen, Leitidee und Herleitung, die sich in mindestens 5 von 7 Merkmalen unterscheiden. Freie Schriftwahl aus Google Fonts statt festem Schriftenpool; Gewohnheitsschriften nur mit Begründung.
