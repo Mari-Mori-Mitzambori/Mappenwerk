@@ -16,7 +16,7 @@ Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst
 
 ### Weg A: über GitHub (empfohlen, mit Updates)
 1. Claude Desktop öffnen → **Customize** → **Plugins** → **Add marketplace**.
-2. Eingeben: `GITHUB-NUTZER/bewerbungs-agent`
+2. Eingeben: `Mari-Mori-Mitzambori/bewerbungs-agent`
 3. Das Plugin **bewerbungs-agent** installieren.
 4. Optional **Sync automatically** einschalten, dann kommen Verbesserungen von selbst.
 
