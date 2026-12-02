@@ -1,3 +1,7 @@
+# Version 3.1.3 (02.12.2026): Sync auslösen
+
+- Keine inhaltlichen Änderungen. Versionssprung per Pull Request, damit Claude den Stand von 3.1.1 und 3.1.2 synchronisiert.
+
 # Version 3.1.2 (02.12.2026): Befehl /start-mappenwerk
 
 - Der Skill `start` heißt jetzt `start-mappenwerk`. Im Befehlsmenü steht damit `/start-mappenwerk` statt eines allgemeinen `/start`.
