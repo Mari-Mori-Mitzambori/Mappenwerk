@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Mappenwerk: dein Bewerbungs-Sparringspartner für Claude, auf Deutsch.",
-    "version": "3.1.1"
+    "version": "3.1.2"
   },
   "plugins": [
     {
       "name": "mappenwerk",
       "source": "./",
       "description": "Dein Bewerbungs-Arbeitsplatz: geführtes Onboarding, Stellensuche mit Bewertung, Anschreiben in deinem Stil und fertige Bewerbungsmappen als PDF. Nichts wird automatisch versendet.",
-      "version": "3.1.1"
+      "version": "3.1.2"
     }
   ]
 }

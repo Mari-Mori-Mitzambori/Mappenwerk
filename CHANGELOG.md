@@ -1,6 +1,11 @@
+# Version 3.1.2 (02.12.2026): Befehl /start-mappenwerk
+
+- Der Skill `start` heißt jetzt `start-mappenwerk`. Im Befehlsmenü steht damit `/start-mappenwerk` statt eines allgemeinen `/start`.
+- Die `CLAUDE.md` der Ordnervorlage verweist auf den neuen Namen. Bestehende Arbeitsordner bekommen sie beim nächsten Start automatisch.
+
 # Version 3.1.1 (02.12.2026): eindeutiger Startbefehl
 
-- Mappenwerk startet mit „Start Mappenwerk“ (oder `/mappenwerk:start`) statt mit einem bloßen „Start“. So kommt es nicht mehr zu Verwechslungen mit anderen Plugins.
+- Mappenwerk startet mit „Start Mappenwerk“ (oder `/start-mappenwerk`) statt mit einem bloßen „Start“. So kommt es nicht mehr zu Verwechslungen mit anderen Plugins.
 
 # Version 3.1 (02.12.2026): Mappenwerk als Plugin
 

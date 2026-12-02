@@ -1,6 +1,6 @@
 ---
-name: start
-description: Startet Mappenwerk. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Nutzen bei „Start Mappenwerk“ oder /mappenwerk:start und vor jeder Bewerbungsaufgabe.
+name: start-mappenwerk
+description: Startet Mappenwerk. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Nutzen bei „Start Mappenwerk“ oder /start-mappenwerk und vor jeder Bewerbungsaufgabe.
 ---
 
 # Start – Arbeitsordner einrichten, aktualisieren, weiterleiten
