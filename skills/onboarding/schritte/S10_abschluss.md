@@ -1,0 +1,9 @@
+# S10 · Abschluss
+
+Ziel: Alles ist gespeichert, der Status steht auf „abgeschlossen“.
+
+1. Prüfen: `basis/wissenspool.md`, `lebenslauf.md`, `profil.md`, `stil.md`, `anschreiben-framework.md` und `anschreiben-referenz.md` sind vorhanden und nicht leer; `design.json` ist gültiges JSON; jede Schriftdatei aus `design.json` liegt in `fonts/`; alle Anhänge aus `profil.md` existieren. Fehlt etwas: den zuständigen Schritt mit `zuruecksetzen` erneut öffnen und den Nutzer kurz informieren. → `dateien_vollstaendig`
+2. Zusammenfassung an den Nutzer: was gespeichert ist (Design, Framework, Stil in je einer Zeile); Konnektor-Stand aus `profil.md` (fehlt Indeed, ein Satz, dass dann nur Anzeigen aus `eingang/` und dem Chat bewertet werden); drei Befehle für den Alltag („Lauf starten“ · Anzeige oder Link schicken · „Ergänze im Pool: …“); der Hinweis, dass jeder Lauf erst eine Auswahlliste zeigt; offene Punkte aus allen Schritten, falls vorhanden. → `zusammenfassung_gezeigt`
+3. Frage: regelmäßigen Suchlauf als geplante Aufgabe einrichten (z. B. werktags morgens)? Ja → mit den Planungswerkzeugen der Sitzung eine geplante Aufgabe anlegen, die den Rechner des Nutzers mit dem Ordner `Bewerbungs-Agent` braucht. Auftrag: „Nutze das Plugin bewerbungs-agent. Lies Bewerbungs-Agent/CLAUDE.md und führe einen Suchlauf aus (Skill stellen-scan, Schritt 1–6). Keine Mappen bauen, keine Rückfragen. Auswahlliste speichern und mir die Liste schicken.“ Dem Nutzer sagen, dass die Läufe nur stattfinden, wenn der Rechner an ist und die Desktop-App läuft, und dass er danach im Chat auswählt. Nein → nichts tun. In beiden Fällen: → `planung_angeboten`
+
+Ende: `abschliessen S10`. Das Skript setzt `onboarding` auf `abgeschlossen`. Dem Nutzer bestätigen: „Onboarding abgeschlossen.“ Dann anbieten, sofort den ersten echten Suchlauf zu starten.

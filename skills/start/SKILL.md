@@ -1,0 +1,44 @@
+---
+name: start
+description: Startet den Bewerbungs-Agent. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Bei „Start“ und vor jeder Bewerbungsaufgabe nutzen.
+---
+
+# Start – Arbeitsordner einrichten, aktualisieren, weiterleiten
+
+Das Plugin enthält die Logik (Skills). Die Daten des Nutzers liegen in **seinem** Arbeitsordner auf seinem Rechner, standardmäßig `Bewerbungs-Agent`. Dieser Skill sorgt dafür, dass der Ordner vollständig und auf dem Stand des Plugins ist, und leitet dann weiter.
+
+Die Vorlage für den Arbeitsordner liegt neben dieser Datei in `ordner-vorlage/`. Ihre Version steht in `ordner-vorlage/config/version.txt`.
+
+## 1. Ordner verbunden?
+- Ist in diesem Chat kein Ordner verbunden: den Nutzer bitten, einen **leeren** Ordner (Empfehlung: `Bewerbungs-Agent` in „Dokumente“) anzulegen und über „+“ → „Ordner hinzufügen“ zu verbinden. Warten.
+- Sind mehrere Ordner verbunden: den nehmen, der `config/status.json` enthält. Gibt es keinen solchen, fragen, welcher der Arbeitsordner sein soll.
+
+## 2. Neu einrichten (Ordner enthält kein `config/status.json`)
+1. Den gesamten Inhalt von `ordner-vorlage/` in den Arbeitsordner kopieren. Vorhandene Dateien des Nutzers nicht überschreiben.
+2. `vorlagen/status-vorlage.json` als `config/status.json` in den Arbeitsordner kopieren.
+3. Einmal auflisten und prüfen, dass `CLAUDE.md`, `config/status.json`, `config/status.py`, `config/version.txt`, `werkzeuge/`, `vorlagen/`, `log/verlauf.json` und `log/anschreiben-index.json` vorhanden sind.
+4. Dem Nutzer in einem Satz sagen: „Dein Arbeitsordner ist eingerichtet. Deine Unterlagen bleiben dort, auf deinem Rechner.“
+
+## 3. Aktualisieren (Ordner ist schon eingerichtet)
+1. `config/version.txt` im Arbeitsordner mit `ordner-vorlage/config/version.txt` vergleichen. Fehlt die Datei im Ordner, gilt sie als älter.
+2. Ist die Plugin-Version neuer: **nur diese Systemdateien** aus `ordner-vorlage/` überschreiben:
+   - `CLAUDE.md`
+   - alles in `werkzeuge/`
+   - alles in `vorlagen/`
+   - `config/status.py`
+   - `config/version.txt`
+3. **Nie anfassen:** `basis/`, `arbeit/`, `eingang/`, `fertig/`, `fonts/`, `log/`, `config/status.json`. Das sind die Daten des Nutzers.
+4. Dem Nutzer in einer Zeile sagen: „Bewerbungs-Agent auf Version X aktualisiert.“ Ist der Status (`config/status.json`) mit der neuen Version nicht mehr lesbar, nichts selbst umbauen. Dem Nutzer den Fehler nennen und fragen, wie er weitermachen will.
+
+## 4. Weiterleiten
+1. `CLAUDE.md` im Arbeitsordner lesen und für den Rest des Chats befolgen.
+2. `python3 config/status.py config/status.json zeigen` ausführen (wie in `CLAUDE.md` unter „Arbeitsweise mit dem Ordner“ beschrieben).
+3. Onboarding nicht `abgeschlossen` → Skill `onboarding` beim `aktueller_schritt` fortsetzen.
+4. Onboarding `abgeschlossen` → das tun, worum der Nutzer gebeten hat. Hat er nur „Start“ gesagt: kurz die drei Befehle für den Alltag nennen („Lauf starten“ · Anzeige oder Link schicken · „Ergänze im Pool: …“) und fragen, womit es losgehen soll.
+
+## Skills dieses Plugins
+- `onboarding`: Ersteinrichtung in 10 Schritten
+- `stellen-scan`: Stellen suchen, Doppelte aussortieren, bewerten, Auswahlliste
+- `bewerbung-schreiben`: Anschreiben nach dem Framework, angepasster Lebenslauf
+- `mappe-bauen`: alles zu einer PDF zusammenführen
+- `pool-pflegen`: Wissen ergänzen, neu bewerten, Abweichungsmodus
