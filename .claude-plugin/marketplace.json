@@ -1,15 +1,15 @@
 {
-  "name": "bewerbungs-agent",
+  "name": "mappenwerk",
   "owner": {
     "name": "Marius Wagner"
   },
   "metadata": {
-    "description": "Bewerbungs-Agent: geführter Bewerbungs-Arbeitsplatz für Claude, auf Deutsch.",
+    "description": "Mappenwerk: dein Bewerbungs-Sparringspartner für Claude, auf Deutsch.",
     "version": "3.1.0"
   },
   "plugins": [
     {
-      "name": "bewerbungs-agent",
+      "name": "mappenwerk",
       "source": "./",
       "description": "Dein Bewerbungs-Arbeitsplatz: geführtes Onboarding, Stellensuche mit Bewertung, Anschreiben in deinem Stil und fertige Bewerbungsmappen als PDF. Nichts wird automatisch versendet.",
       "version": "3.1.0"

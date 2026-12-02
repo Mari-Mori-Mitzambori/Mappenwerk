@@ -1,3 +1,11 @@
+# Version 3.1 (02.12.2026): Mappenwerk als Plugin
+
+- Neuer Name: **Mappenwerk** (vorher Bewerbungs-Agent).
+- Als Claude-Plugin installierbar, per GitHub-Marketplace `Mari-Mori-Mitzambori/Mappenwerk` oder als ZIP-Upload.
+- Neuer Skill `start`: richtet einen leeren Arbeitsordner selbst ein. Projektanweisungen und `START_HIER.md` entfallen.
+- Updates: `start` erneuert im Arbeitsordner nur die Systemdateien (`CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py`, `config/version.txt`). Daten in `basis/`, `log/`, `arbeit/`, `fertig/` bleiben unberührt.
+- Bestehende Ordner aus Version 3 funktionieren weiter: Ordner verbinden, `/mappenwerk:start` ausführen.
+
 # Änderungen Version 3 (01.12.2026)
 
 Grundlage: Kritik aus dem Testdurchlauf. Jeder Punkt wurde in To-dos zerlegt, gegen die vorhandenen Funktionen (Version 2) geprüft und umgesetzt.

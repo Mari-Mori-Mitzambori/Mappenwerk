@@ -1,4 +1,4 @@
-# Bewerbungs-Agent
+# Mappenwerk
 
 Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst einmal deine Unterlagen ein und legst Design und Schreibstil fest. Danach bekommst du für jede Stelle, die du auswählst, eine fertige Bewerbungsmappe als PDF (Anschreiben, angepasster Lebenslauf, Anlagen).
 
@@ -16,18 +16,18 @@ Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst
 
 ### Weg A: über GitHub (empfohlen, mit Updates)
 1. Claude Desktop öffnen → **Customize** → **Plugins** → **Add marketplace**.
-2. Eingeben: `Mari-Mori-Mitzambori/bewerbungs-agent`
-3. Das Plugin **bewerbungs-agent** installieren.
+2. Eingeben: `Mari-Mori-Mitzambori/Mappenwerk`
+3. Das Plugin **mappenwerk** installieren.
 4. Optional **Sync automatically** einschalten, dann kommen Verbesserungen von selbst.
 
 ### Weg B: als Datei
-1. `bewerbungs-agent.zip` herunterladen (unter **Releases** oder direkt von mir).
+1. `mappenwerk.zip` herunterladen (unter **Releases** oder direkt von mir).
 2. Claude Desktop → **Customize** → **Plugins** → **Upload plugin** → ZIP auswählen.
 
 ## Loslegen
-1. Auf deinem Rechner einen **leeren Ordner** anlegen, z. B. `Dokumente/Bewerbungs-Agent`.
+1. Auf deinem Rechner einen **leeren Ordner** anlegen, z. B. `Dokumente/Mappenwerk`.
 2. In Claude Desktop einen neuen Chat öffnen und über **„+“ → „Ordner hinzufügen“** diesen Ordner verbinden.
-3. `/bewerbungs-agent:start` eingeben (oder einfach „Start“ schreiben).
+3. `/mappenwerk:start` eingeben (oder einfach „Start“ schreiben).
 
 Claude richtet den Ordner ein und führt dich durch das Onboarding (10 Schritte, ca. 40–60 Minuten):
 Unterlagen → Wissenspool → Zielprofil → Design → Schreibstil → Bauplan fürs Anschreiben → Probelauf → Feinschliff.

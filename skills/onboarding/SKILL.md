@@ -1,6 +1,6 @@
 ---
 name: onboarding
-description: Ersteinrichtung des Bewerbungs-Agents in 10 Schritten (S1–S10) als Frage-Antwort-Dialog. Wird in jedem Chat an der offenen Stelle fortgesetzt, bis das Onboarding abgeschlossen ist.
+description: Ersteinrichtung von Mappenwerk in 10 Schritten (S1–S10) als Frage-Antwort-Dialog. Wird in jedem Chat an der offenen Stelle fortgesetzt, bis das Onboarding abgeschlossen ist.
 ---
 
 # Onboarding – Steuerung

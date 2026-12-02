@@ -1,16 +1,16 @@
 ---
 name: start
-description: Startet den Bewerbungs-Agent. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Bei „Start“ und vor jeder Bewerbungsaufgabe nutzen.
+description: Startet Mappenwerk. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Bei „Start“ und vor jeder Bewerbungsaufgabe nutzen.
 ---
 
 # Start – Arbeitsordner einrichten, aktualisieren, weiterleiten
 
-Das Plugin enthält die Logik (Skills). Die Daten des Nutzers liegen in **seinem** Arbeitsordner auf seinem Rechner, standardmäßig `Bewerbungs-Agent`. Dieser Skill sorgt dafür, dass der Ordner vollständig und auf dem Stand des Plugins ist, und leitet dann weiter.
+Das Plugin enthält die Logik (Skills). Die Daten des Nutzers liegen in **seinem** Arbeitsordner auf seinem Rechner, standardmäßig `Mappenwerk`. Dieser Skill sorgt dafür, dass der Ordner vollständig und auf dem Stand des Plugins ist, und leitet dann weiter.
 
 Die Vorlage für den Arbeitsordner liegt neben dieser Datei in `ordner-vorlage/`. Ihre Version steht in `ordner-vorlage/config/version.txt`.
 
 ## 1. Ordner verbunden?
-- Ist in diesem Chat kein Ordner verbunden: den Nutzer bitten, einen **leeren** Ordner (Empfehlung: `Bewerbungs-Agent` in „Dokumente“) anzulegen und über „+“ → „Ordner hinzufügen“ zu verbinden. Warten.
+- Ist in diesem Chat kein Ordner verbunden: den Nutzer bitten, einen **leeren** Ordner (Empfehlung: `Mappenwerk` in „Dokumente“) anzulegen und über „+“ → „Ordner hinzufügen“ zu verbinden. Warten.
 - Sind mehrere Ordner verbunden: den nehmen, der `config/status.json` enthält. Gibt es keinen solchen, fragen, welcher der Arbeitsordner sein soll.
 
 ## 2. Neu einrichten (Ordner enthält kein `config/status.json`)
@@ -28,7 +28,7 @@ Die Vorlage für den Arbeitsordner liegt neben dieser Datei in `ordner-vorlage/`
    - `config/status.py`
    - `config/version.txt`
 3. **Nie anfassen:** `basis/`, `arbeit/`, `eingang/`, `fertig/`, `fonts/`, `log/`, `config/status.json`. Das sind die Daten des Nutzers.
-4. Dem Nutzer in einer Zeile sagen: „Bewerbungs-Agent auf Version X aktualisiert.“ Ist der Status (`config/status.json`) mit der neuen Version nicht mehr lesbar, nichts selbst umbauen. Dem Nutzer den Fehler nennen und fragen, wie er weitermachen will.
+4. Dem Nutzer in einer Zeile sagen: „Mappenwerk auf Version X aktualisiert.“ Ist der Status (`config/status.json`) mit der neuen Version nicht mehr lesbar, nichts selbst umbauen. Dem Nutzer den Fehler nennen und fragen, wie er weitermachen will.
 
 ## 4. Weiterleiten
 1. `CLAUDE.md` im Arbeitsordner lesen und für den Rest des Chats befolgen.

@@ -1,13 +1,13 @@
-# Bewerbungs-Agent (Version 3.1, Plugin)
+# Mappenwerk (Version 3.1, Plugin)
 
 Dieser Ordner ist der Arbeitsplatz für Bewerbungen. Claude sucht Stellen, bewertet sie und zeigt sie dem Nutzer zur Auswahl. Für jede **ausgewählte** Stelle entsteht eine fertige Bewerbungsmappe als PDF. Claude schickt nie selbst eine Bewerbung ab.
 
-Die Logik kommt aus dem Plugin `bewerbungs-agent` (Skills `start`, `onboarding`, `stellen-scan`, `bewerbung-schreiben`, `mappe-bauen`, `pool-pflegen`). Dieser Ordner enthält die Daten des Nutzers und die Werkzeuge. `CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py` und `config/version.txt` werden bei Plugin-Updates vom Skill `start` überschrieben und nicht von Hand geändert.
+Die Logik kommt aus dem Plugin `mappenwerk` (Skills `start`, `onboarding`, `stellen-scan`, `bewerbung-schreiben`, `mappe-bauen`, `pool-pflegen`). Dieser Ordner enthält die Daten des Nutzers und die Werkzeuge. `CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py` und `config/version.txt` werden bei Plugin-Updates vom Skill `start` überschrieben und nicht von Hand geändert.
 
 ## Regel 0: Status prüfen (vor jeder Aufgabe)
-Ist der Ordner `Bewerbungs-Agent` in diesem Chat nicht verbunden: den Nutzer bitten, ihn über „+“ → „Ordner hinzufügen“ zu verbinden, und warten.
+Ist der Arbeitsordner (Standard: `Mappenwerk`) in diesem Chat nicht verbunden: den Nutzer bitten, ihn über „+“ → „Ordner hinzufügen“ zu verbinden, und warten.
 
-Einmal pro Chat zuerst den Skill `start` des Plugins ausführen (prüft Struktur und Version). Ist das Plugin nicht installiert: dem Nutzer sagen, dass das Plugin `bewerbungs-agent` installiert sein muss, und mit dem Ordner so weit wie möglich arbeiten.
+Einmal pro Chat zuerst den Skill `start` des Plugins ausführen (prüft Struktur und Version). Ist das Plugin nicht installiert: dem Nutzer sagen, dass das Plugin `mappenwerk` installiert sein muss, und mit dem Ordner so weit wie möglich arbeiten.
 
 `python3 config/status.py config/status.json zeigen` ausführen (siehe „Arbeitsweise mit dem Ordner“).
 - `onboarding` ist nicht `abgeschlossen` → Skill `onboarding` beim `aktueller_schritt` fortsetzen. Dem Nutzer in einem Satz sagen, dass das Profil erst fertig eingerichtet werden muss, egal was er angefragt hat. Vorher keine Stellensuche, keine Mappe und keine Pool-Pflege außerhalb des Onboardings.
@@ -66,7 +66,7 @@ Einmal pro Chat zuerst den Skill `start` des Plugins ausführen (prüft Struktur
 - Ohne Nutzer (geplanter Lauf): nur suchen, bewerten, Auswahlliste speichern und melden. Keine Mappen.
 
 ## Skills
-Alle Skills kommen aus dem Plugin `bewerbungs-agent` (aufrufbar z. B. als `/bewerbungs-agent:start`).
+Alle Skills kommen aus dem Plugin `mappenwerk` (aufrufbar z. B. als `/mappenwerk:start`).
 - `start`: Arbeitsordner einrichten bzw. aktualisieren, dann weiterleiten
 - `onboarding` (mit den Schritt-Anleitungen in seinem Unterordner `schritte/`): Ersteinrichtung in 10 Schritten, Pflicht ab dem ersten Chat
 - `stellen-scan`: Stellen suchen, Doppelte aussortieren, bewerten, Auswahlliste zeigen, Auswahl festhalten
