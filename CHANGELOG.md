@@ -1,3 +1,7 @@
+# Version 1.0.2 (02.12.2026)
+
+- `plugin.json`: `displayName` „Mappenwerk“ und `icon` (`./.claude-plugin/icon.png`) eingetragen.
+
 # Version 1.0.1 (02.12.2026)
 
 - MIT-Lizenz ergänzt (`LICENSE`, Feld `license` in `plugin.json`).
