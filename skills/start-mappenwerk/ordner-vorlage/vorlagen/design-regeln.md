@@ -1,6 +1,6 @@
 # Design-Regeln (Grundlage für S5 und mappe-bauen)
 
-Es gibt kein festes Grunddesign. Entwurf A wird aus den Unterlagen des Nutzers abgeleitet, B und C sind bewusst andere Alternativen. Für alle Entwürfe gelten die festen Regeln unten.
+Es gibt kein festes Grunddesign. Die drei Entwürfe in S5 sind drei Designrichtungen, hergeleitet aus einer Recherche zum Zielmarkt der Person und aus ihrer Persönlichkeit. Für alle Entwürfe gelten die festen Regeln unten. Innerhalb dieser Regeln ist der Spielraum bewusst groß.
 
 ## Feste Regeln (ATS und Lesbarkeit)
 - A4, einspaltig. Mehrspaltige Vorlagen werden einspaltig umgesetzt: Seitenleisten-Inhalte (Kontakt, Kompetenzen, Sprachen) wandern als eigene Abschnitte in den Hauptfluss.
@@ -33,29 +33,42 @@ Es gibt kein festes Grunddesign. Entwurf A wird aus den Unterlagen des Nutzers a
 | Futura, Century Gothic | – | Jost |
 | Avenir, Proxima Nova, Gotham | – | Manrope, Nunito Sans, Montserrat |
 
-### Schriftenpool für die Alternativen B und C
-- **Sans, sachlich:** Inter · Source Sans 3 · IBM Plex Sans · Work Sans · Arimo
-- **Sans, warm/rund:** Lato · Nunito Sans · Open Sans · Manrope
-- **Sans, geometrisch:** Jost · Montserrat
-- **Serif, klassisch:** Source Serif 4 · Libre Baskerville · EB Garamond · Crimson Pro
-- **Serif, modern/lesefreundlich:** Lora · Merriweather · Gelasio
-- **Mono (nur für Auszeichnungen):** IBM Plex Mono · JetBrains Mono
-Vor der Verwendung mit `schrift_laden.py --pruefen "<Familie>"` prüfen, ob sie ladbar ist.
+### Schriftwahl
+Jede frei lizenzierte Schrift aus Google Fonts ist erlaubt. Gewählt wird nach dem Charakter der Designrichtung, nicht nach Gewohnheit. Die Liste unten ist eine **Orientierung** für Schriftcharaktere, keine Grenze.
+- **Grotesk, sachlich-neutral:** IBM Plex Sans · Public Sans · Hanken Grotesk · Instrument Sans · Schibsted Grotesk
+- **Grotesk, warm/humanistisch:** Source Sans 3 · Fira Sans · Atkinson Hyperlegible · Mulish · Nunito Sans
+- **Grotesk, geometrisch/markant:** Jost · Outfit · Space Grotesk · Sora · Lexend
+- **Grotesk, schmal/kompakt (für dichte Profile):** Archivo · Barlow · IBM Plex Sans Condensed · Roboto Condensed
+- **Serif, klassisch/seriös:** Source Serif 4 · Libre Baskerville · EB Garamond · Crimson Pro · Cormorant Garamond (nur Überschriften)
+- **Serif, zeitgenössisch/redaktionell:** Newsreader · Fraunces · Literata · Spectral · Young Serif (nur Überschriften)
+- **Serif, lesefreundlich:** Lora · Merriweather · Gelasio · PT Serif
+- **Slab/Charakter:** Roboto Slab · Zilla Slab · Bitter
+- **Mono (nur Auszeichnungen wie Daten oder Tools):** IBM Plex Mono · JetBrains Mono · DM Mono
+Regeln:
+- **Gewohnheitsschriften** (Inter, Open Sans, Roboto, Lato, Montserrat, Arial-Ersatz Arimo) nur, wenn die Recherche genau diesen neutralen Charakter verlangt; die Begründung steht in der Herleitung der Richtung.
+- Schriftpaare bewusst bauen: Kontrast über Klasse (z. B. Serif-Überschrift + Grotesk-Text) oder über Gewicht und Breite innerhalb einer Familie. Zwei ähnliche Grotesken nebeneinander vermeiden.
+- Anzeigeschriften mit starkem Charakter nur für Name und Überschriften, nie für Fließtext.
+- Vor der Verwendung mit `schrift_laden.py --pruefen "<Familie>"` prüfen, ob sie ladbar ist.
 
-## Regeln für die drei Entwürfe
-- **A „Aus deinen Unterlagen“:** übernimmt Farbwelt, Schriftklasse, Gewichtung und Details der Referenz (z. B. Linien, Großbuchstaben bei Überschriften). Ist die Referenz mehrspaltig, wird sie einspaltig. Gibt es keine Referenz: Charakter aus Zielrollen und Branchen ableiten.
-- **B und C „Alternativen“:** unterscheiden sich von A in mindestens 3 von 4 Merkmalen:
-  1. Schriftklasse oder -familie (mindestens eine der beiden Rollen in einer anderen Klasse)
-  2. Akzentfarbton (Farbtonabstand mind. 60° oder Wechsel zwischen farbig und neutral/dunkel)
-  3. Überschriftenstil (z. B. Großbuchstaben mit Sperrung · Kapitälchen-Anmutung · normal in Akzentfarbe · mit oder ohne Linie)
-  4. Kopfanordnung innerhalb des Wireframes (linksbündig · zentriert · Name groß mit Akzentlinie)
-  B und C unterscheiden sich auch voneinander in mindestens 2 dieser Merkmale. Faustregel: eine Alternative sachlicher, eine persönlicher als A.
-- Farbvorschläge passend zu Branche und Persönlichkeit, Kontrast immer prüfen.
+## Regeln für die drei Designrichtungen
+- **Herleitung statt Vorlage:** Jede Richtung stützt sich auf mindestens zwei Befunde aus `arbeit/_design/markt-recherche.md` und mindestens ein Persönlichkeitsmerkmal aus dem Pool. Ohne Herleitung kein Entwurf.
+- **Spielraum:** Alle drei liegen im Gestaltungsspielraum aus der Recherche (1–5): eine am zurückhaltenden Rand, eine in der Mitte, eine am mutigen Rand.
+- **Vielfalt:** Jedes Paar unterscheidet sich in mindestens 5 von 7 Merkmalen:
+  1. Schriftklasse des Fließtexts
+  2. Schriftklasse der Überschriften
+  3. Akzentfarbton (mind. 60° Farbtonabstand oder Wechsel zwischen farbig und neutral/dunkel)
+  4. Farbmenge (neutral · akzentuiert · farbig, z. B. ein Farbband am Seitenrand ohne Text darauf)
+  5. Überschriftenstil (Großbuchstaben mit Sperrung · Kapitälchen-Anmutung · Serif normal · in Akzentfarbe · mit/ohne Linie · mit Nummer oder Marke)
+  6. Kopfanordnung (linksbündig · zentriert · Name groß mit Akzentlinie · Name und Kontakt in einer Zeile · Farbband über oder neben dem Kopf, ohne Text darauf)
+  7. Dichte und Rhythmus (luftig mit viel Weißraum · ausgewogen · kompakt mit Label-Spalte)
+- **Kein Standard ohne Grund:** Eine Richtung, die nur das Übliche wiederholt (serifenlos, Blau, linksbündig, dünne Linie), braucht eine ausdrückliche Begründung aus der Recherche.
+- **Vorlage des Nutzers:** Höchstens eine Richtung darf eine Weiterentwicklung der Vorlage sein. Ist die Vorlage mehrspaltig, wird sie einspaltig.
+- **Farbe:** aus Branche, Zielarbeitgebern und Persönlichkeit hergeleitet, Kontrast immer prüfen (siehe feste Regeln). Logos und Markenzeichen von Arbeitgebern werden nie übernommen.
 
 ## Schema `basis/design.json`
 {
-  "entwurf": "A | B | C | Mischung",
-  "herkunft": "z. B. A aus Lebenslauf_ATS.pdf (Calibri → Carlito, Akzent #1F5F7A)",
+  "richtung": {"name": "z. B. Leise Präzision", "entwurf": "1 | 2 | 3 | Mischung", "leitidee": "ein Satz", "herleitung": ["Befund …", "Merkmal …"], "spielraum": 2, "recherche": "arbeit/_design/markt-recherche.md"},
+  "herkunft": "z. B. Richtung 2, Akzent aus Mischung mit Richtung 1; Vorlage Lebenslauf_ATS.pdf nicht verwendet",
   "wireframe": "W1 | W2 | W3",
   "kopf": {"portal": "voll | kompakt | minimal", "email_druck": "voll | kompakt | minimal", "standard": "email_druck"},
   "reihenfolge": ["profil", "kompetenzen", "berufserfahrung", "ausbildung", "zertifikate", "sprachen", "engagement"],
@@ -72,7 +85,8 @@ Vor der Verwendung mit `schrift_laden.py --pruefen "<Familie>"` prüfen, ob sie 
   "zeilenhoehe": 1.45,
   "absatzabstand_pt": 10,
   "ueberschrift_stil": {"schrift": "text | auszeichnung", "gewicht": 600, "grossbuchstaben": false, "sperrung_pt": 0, "linie_pt": 0, "farbe": "akzent"},
-  "kopf_stil": {"ausrichtung": "links | zentriert", "akzentlinie": false},
+  "kopf_stil": {"ausrichtung": "links | zentriert", "akzentlinie": false, "farbband": "null | oben | links (dekorativ, ohne Text darauf)"},
+  "dichte": "luftig | ausgewogen | kompakt",
   "foto": {"datei": "basis/unterlagen/… | null", "position": "oben rechts", "breite_cm": 3.4, "hoehe_cm": 4.4, "nur_lebenslauf": true},
   "label_spalte_cm": 3.6,
   "kopfzeile_folgeseite": "[Name] · Lebenslauf · Seite 2",

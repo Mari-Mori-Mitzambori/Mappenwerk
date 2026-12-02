@@ -1,11 +1,11 @@
 {
-  "version": 3,
+  "version": 1,
   "onboarding": "offen",
   "aktueller_schritt": "S1",
   "schritte": [
     {
       "id": "S1",
-      "name": "Start, Technik & Konnektoren",
+      "name": "Start & Technik",
       "status": "offen",
       "begonnen": null,
       "abgeschlossen": null,
@@ -13,7 +13,6 @@
         "ordner_verbunden": false,
         "struktur_vollstaendig": false,
         "technik_bereit": false,
-        "konnektoren_abgefragt": false,
         "system_erklaert": false
       },
       "optional": [],
@@ -28,14 +27,15 @@
       "begonnen": null,
       "abgeschlossen": null,
       "kriterien": {
-        "pflicht_gezeigt": false,
-        "lebenslauf_vorhanden": false,
+        "lebenslauf_geklaert": false,
         "nachweis_vorhanden": false,
         "weitere_abgefragt": false,
         "design_referenz_abgefragt": false,
         "inventar_bestaetigt": false
       },
-      "optional": [],
+      "optional": [
+        "nachweis_vorhanden"
+      ],
       "wirkt_auf": [
         "S3",
         "S4",
@@ -51,20 +51,26 @@
     },
     {
       "id": "S3",
-      "name": "Wissenspool",
+      "name": "Wissenspool & Lebenslauf",
       "status": "offen",
       "begonnen": null,
       "abgeschlossen": null,
       "kriterien": {
         "alle_dateien_gelesen": false,
         "wissenspool_erstellt": false,
+        "lebenslauf_aufgebaut": false,
+        "lebenslauf_bestaetigt": false,
         "lebenslauf_master_erstellt": false,
         "widersprueche_notiert": false,
         "bilanz_gezeigt": false
       },
-      "optional": [],
+      "optional": [
+        "lebenslauf_aufgebaut",
+        "lebenslauf_bestaetigt"
+      ],
       "wirkt_auf": [
         "S4",
+        "S5",
         "S9",
         "S10"
       ],
@@ -92,6 +98,7 @@
       },
       "optional": [],
       "wirkt_auf": [
+        "S5",
         "S7",
         "S9",
         "S10"
@@ -110,23 +117,23 @@
       "begonnen": null,
       "abgeschlossen": null,
       "kriterien": {
-        "referenz_analysiert": false,
-        "trends_recherchiert": false,
-        "wireframe_gewaehlt": false,
+        "ausgangslage_erfasst": false,
+        "markt_recherchiert": false,
+        "aufbau_gewaehlt": false,
+        "richtungen_abgeleitet": false,
         "entwuerfe_erstellt": false,
         "vergleich_gezeigt": false,
         "design_gewaehlt": false,
         "schriften_abgelegt": false,
         "design_gespeichert": false
       },
-      "optional": [
-        "trends_recherchiert"
-      ],
+      "optional": [],
       "wirkt_auf": [
         "S9",
         "S10"
       ],
       "ergebnisse": [
+        "arbeit/_design/markt-recherche.md",
         "basis/design.json",
         "fonts/"
       ],
@@ -226,18 +233,21 @@
     },
     {
       "id": "S10",
-      "name": "Abschluss",
+      "name": "Konnektoren & Abschluss",
       "status": "offen",
       "begonnen": null,
       "abgeschlossen": null,
       "kriterien": {
         "dateien_vollstaendig": false,
+        "konnektoren_abgefragt": false,
         "zusammenfassung_gezeigt": false,
         "planung_angeboten": false
       },
       "optional": [],
       "wirkt_auf": [],
-      "ergebnisse": [],
+      "ergebnisse": [
+        "basis/profil.md"
+      ],
       "offene_punkte": []
     }
   ],

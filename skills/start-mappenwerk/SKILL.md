@@ -20,8 +20,9 @@ Die Vorlage für den Arbeitsordner liegt neben dieser Datei in `ordner-vorlage/`
 4. Dem Nutzer in einem Satz sagen: „Dein Arbeitsordner ist eingerichtet. Deine Unterlagen bleiben dort, auf deinem Rechner.“
 
 ## 3. Aktualisieren (Ordner ist schon eingerichtet)
-1. `config/version.txt` im Arbeitsordner mit `ordner-vorlage/config/version.txt` vergleichen. Fehlt die Datei im Ordner, gilt sie als älter.
-2. Ist die Plugin-Version neuer: **nur diese Systemdateien** aus `ordner-vorlage/` überschreiben:
+1. `config/version.txt` im Arbeitsordner mit `ordner-vorlage/config/version.txt` vergleichen. Fehlt die Datei im Ordner, gilt sie als veraltet.
+   - **Ordner aus der Zeit vor Version 1** (Feld `"version"` in `config/status.json` ist nicht `1`, oder `version.txt` beginnt mit `3.`): Diese Ordner stammen aus der Testphase, ihr Onboarding hat andere Schritte. Nichts überschreiben. Dem Nutzer in zwei Sätzen sagen, dass Mappenwerk mit Version 1 neu gestartet ist, und empfehlen, einen neuen leeren Ordner zu verbinden; seine Unterlagen aus `basis/unterlagen/` kann er dort in S2 wieder ablegen. Auf seine Antwort warten.
+2. Weicht die Plugin-Version ab (und der Ordner ist ab Version 1): **nur diese Systemdateien** aus `ordner-vorlage/` überschreiben:
    - `CLAUDE.md`
    - alles in `werkzeuge/`
    - alles in `vorlagen/`

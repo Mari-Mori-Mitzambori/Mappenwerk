@@ -35,12 +35,12 @@
 1. basis/unterlagen/[Datei].pdf
 2. …
 
-## Konnektoren (Stand aus S1)
-- Indeed: verbunden | nicht verbunden
-- Weitere Jobquellen: …
+## Konnektoren (Stand aus S10; bis dahin „noch nicht abgefragt“)
+- Indeed: verbunden | gewünscht, noch nicht verbunden | nein
+- Weitere Jobquellen (z. B. LinkedIn, StepStone, Arbeitsagentur): …
 - E-Mail-Entwürfe: [Gmail/Outlook] | nein
+- Ablage und Kalender: [Google Drive/Google Kalender/OneDrive] | nein
 - Tracker: [Trello/Notion] | nein
-- Ablage: [Google Drive/OneDrive] | nein
 
 ## Nie verwenden
 - [Inhalte, die der Nutzer ausdrücklich ausschließt]

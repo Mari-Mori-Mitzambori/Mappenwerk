@@ -35,8 +35,8 @@ Das Onboarding besteht aus 10 Schritten. Jeder Schritt hat eine eigene Anleitung
 
 ## Regeln
 - Die Reihenfolge ist fest. Kein Schritt beginnt, bevor der vorherige erledigt ist; das Skript erzwingt das.
-- Pflichtkriterien lassen sich nicht überspringen. Optionale Kriterien (Liste `optional`) nur mit `uebersprungen`, wenn der Nutzer es will oder es technisch nicht geht; den Grund mit `punkt` notieren.
-- Kriterien, die eine Entscheidung des Nutzers verlangen, nur nach seiner ausdrücklichen Antwort setzen, auch wenn er „mach einfach“ sagt. Dann einen klaren Vorschlag machen und nur „Passt so?“ fragen. Das sind: `inventar_bestaetigt`, `zielprofil_bestaetigt`, `anhaenge_festgelegt`, `wireframe_gewaehlt`, `design_gewaehlt`, `stil_gewaehlt`, `framework_bestaetigt`, `nutzer_freigabe`.
+- Pflichtkriterien lassen sich nicht überspringen. Optionale Kriterien (Liste `optional`) nur mit `uebersprungen` und nur unter der Bedingung, die in der Anleitung des Schritts steht; den Grund mit `punkt` notieren. (`nachweis_vorhanden` nur, wenn es wirklich keinen Nachweis gibt; `lebenslauf_aufgebaut` und `lebenslauf_bestaetigt` nur, wenn der Lebenslauf laut Inventar `vorhanden` ist.)
+- Kriterien, die eine Entscheidung des Nutzers verlangen, nur nach seiner ausdrücklichen Antwort setzen, auch wenn er „mach einfach“ sagt. Dann einen klaren Vorschlag machen und nur „Passt so?“ fragen. Das sind: `lebenslauf_geklaert`, `lebenslauf_bestaetigt`, `inventar_bestaetigt`, `zielprofil_bestaetigt`, `anhaenge_festgelegt`, `aufbau_gewaehlt`, `design_gewaehlt`, `stil_gewaehlt`, `framework_bestaetigt`, `nutzer_freigabe`.
 - Will der Nutzer einen früheren Schritt ändern: vorher in einem Satz sagen, welche Schritte dadurch erneut laufen, dann `zuruecksetzen <Schritt>`. Das setzt den Schritt, alle direkt und indirekt abhängigen Schritte aus `wirkt_auf` und den letzten Schritt zurück. Vorhandene Ergebnisdateien bleiben liegen und werden im erneuten Durchlauf überarbeitet, nicht neu begonnen.
 - Anfragen außerhalb des Onboardings (z. B. „bewirb mich bei …“): in einem Satz erklären, dass erst das Onboarding fertig sein muss. Eine mitgeschickte Anzeige nach `stellen-scan` 1c in `eingang/` sichern (mit Link-Suche), aber noch nicht bewerten. Dann beim aktuellen Schritt weitermachen.
 - Jede Nachricht im Onboarding beginnt mit der Fortschrittszeile, z. B. **Schritt 3/10 · Wissenspool**.
@@ -46,13 +46,13 @@ Das Onboarding besteht aus 10 Schritten. Jeder Schritt hat eine eigene Anleitung
 ## Übersicht
 | Schritt | Anleitung | Kriterien (alle Pflicht, außer markiert) | Ergebnis |
 |---|---|---|---|
-| S1 Start, Technik & Konnektoren | `S1_start.md` | ordner_verbunden · struktur_vollstaendig · technik_bereit · konnektoren_abgefragt · system_erklaert | Struktur, Technik, Konnektoren |
-| S2 Unterlagen | `S2_unterlagen.md` | pflicht_gezeigt · lebenslauf_vorhanden · nachweis_vorhanden · weitere_abgefragt · design_referenz_abgefragt · inventar_bestaetigt | `basis/unterlagen/` |
-| S3 Wissenspool | `S3_wissenspool.md` | alle_dateien_gelesen · wissenspool_erstellt · lebenslauf_master_erstellt · widersprueche_notiert · bilanz_gezeigt | `wissenspool.md`, `lebenslauf.md` |
+| S1 Start & Technik | `S1_start.md` | ordner_verbunden · struktur_vollstaendig · technik_bereit · system_erklaert | Struktur, Technik |
+| S2 Unterlagen | `S2_unterlagen.md` | lebenslauf_geklaert · nachweis_vorhanden (optional) · weitere_abgefragt · design_referenz_abgefragt · inventar_bestaetigt | `basis/unterlagen/`, Lebenslauf-Weg im Inventar |
+| S3 Wissenspool & Lebenslauf | `S3_wissenspool.md` | alle_dateien_gelesen · wissenspool_erstellt · lebenslauf_aufgebaut (optional) · lebenslauf_bestaetigt (optional) · lebenslauf_master_erstellt · widersprueche_notiert · bilanz_gezeigt | `wissenspool.md`, `lebenslauf.md` |
 | S4 Ergänzungen & Zielprofil | `S4_ergaenzungen.md` | widersprueche_geklaert · zielprofil_bestaetigt · luecken_abgefragt · persoenlichkeit_abgefragt · persoenliches_abgefragt · anhaenge_festgelegt · profil_gespeichert · pool_aktualisiert | `profil.md`, Pool aktualisiert |
-| S5 Design | `S5_design.md` | referenz_analysiert · trends_recherchiert (optional) · wireframe_gewaehlt · entwuerfe_erstellt · vergleich_gezeigt · design_gewaehlt · schriften_abgelegt · design_gespeichert | `design.json`, `fonts/` |
+| S5 Design | `S5_design.md` | ausgangslage_erfasst · markt_recherchiert · aufbau_gewaehlt · richtungen_abgeleitet · entwuerfe_erstellt · vergleich_gezeigt · design_gewaehlt · schriften_abgelegt · design_gespeichert | `markt-recherche.md`, `design.json`, `fonts/` |
 | S6 Schreibstil | `S6_stil.md` | weg_gewaehlt · probe_gezeigt · stil_gewaehlt · sperrliste_abgefragt · stil_gespeichert | `stil.md` |
 | S7 Anschreiben-Framework | `S7_framework.md` | bloecke_abgefragt · feste_saetze_geklaert · framework_probe_gezeigt · framework_bestaetigt · framework_gespeichert | `anschreiben-framework.md` |
 | S8 Probelauf | `S8_probelauf.md` | probestelle_erstellt · bewertung_erstellt · texte_erstellt · aehnlichkeit_geprueft · mappe_erstellt · mappe_geprueft · mappe_gesendet | Probe-Mappe |
 | S9 Feinschliff | `S9_feinschliff.md` | feedback_eingeholt · aenderungen_gespeichert · nutzer_freigabe · referenz_gespeichert | `anschreiben-referenz.md` |
-| S10 Abschluss | `S10_abschluss.md` | dateien_vollstaendig · zusammenfassung_gezeigt · planung_angeboten | Status „abgeschlossen“ |
+| S10 Konnektoren & Abschluss | `S10_abschluss.md` | dateien_vollstaendig · konnektoren_abgefragt · zusammenfassung_gezeigt · planung_angeboten | Konnektoren in `profil.md`, Status „abgeschlossen“ |

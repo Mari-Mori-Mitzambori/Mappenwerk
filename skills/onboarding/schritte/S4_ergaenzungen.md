@@ -11,7 +11,7 @@ Ziel: Der Pool ist geklärt und ergänzt, `basis/profil.md` steht. Antworten nac
    5. Ausschlüsse (Rollen, Branchen, Unternehmensarten)
    6. Branchen stark und mittel
    Erst nach der letzten Antwort: → `zielprofil_bestaetigt`
-3. **Lücken:** die 4–6 wichtigsten offenen Punkte im Pool (eigener Anteil, Zahlen, Tools, Zeiträume), je eine kurze Frage. Antworten mit [AS] in den Pool. → `luecken_abgefragt`
+3. **Lücken:** die 4–6 wichtigsten offenen Punkte im Pool (eigener Anteil, Zahlen, Tools, Zeiträume), je eine kurze Frage. Antworten mit [AS] in den Pool. Was schon im Lebenslauf-Interview (S3 Teil B) gefragt wurde, nicht noch einmal fragen; gibt es nichts mehr zu fragen, das Kriterium direkt setzen. → `luecken_abgefragt`
 4. **Persönlichkeit**, zwei Fragen nacheinander, jeweils mit Freitext und „überspringen“:
    1. „Was macht dich persönlich aus? Was schätzen andere an dir, und was schätzt du selbst an dir?“ Dazu 4 Vorschläge als Mehrfachauswahl anbieten, abgeleitet aus Zeugnissen und Stationen (z. B. „ruhig unter Druck“, „bringt Leute zusammen“). Ergänzen in eigenen Worten ist ausdrücklich erwünscht.
    2. „Welche Softskills oder Haltungen gehören zu dir, stehen aber in keinem Dokument? Gern mit einer kurzen Situation, in der das sichtbar wurde.“
@@ -23,7 +23,7 @@ Ziel: Der Pool ist geklärt und ergänzt, `basis/profil.md` steht. Antworten nac
    - Referenzpersonen und Kontakte, die genannt werden dürfen
    → `persoenliches_abgefragt`
 6. **Anhänge:** Vorschlag aus dem Inventar (S2) mit den dort gewählten Positionen; der Nutzer bestätigt Auswahl und Reihenfolge. Anhänge müssen PDF sein: Bilder (JPG/PNG) und Word-Dateien vorher in PDF umwandeln, als `basis/unterlagen/<Name>.pdf` ablegen und diese PDF eintragen; das Original bleibt unverändert. → `anhaenge_festgelegt`
-7. `basis/profil.md` nach `vorlagen/profil-vorlage.md` speichern, inklusive 8–12 Suchbegriffen aus den Zielrollen, Standardschwellen 75/60 und dem Konnektor-Stand aus S1. → `profil_gespeichert`
+7. `basis/profil.md` nach `vorlagen/profil-vorlage.md` speichern, inklusive 8–12 Suchbegriffen aus den Zielrollen, Standardschwellen 75/60. Im Abschnitt „Konnektoren“ steht vorerst „noch nicht abgefragt (folgt in S10)“. → `profil_gespeichert`
 8. Pool und Master-Lebenslauf aktualisieren; im Pool die Titel- und Profilvarianten je Zielrolle ergänzen. → `pool_aktualisiert`
 
 Ende: `abschliessen S4`, direkt weiter mit S5.

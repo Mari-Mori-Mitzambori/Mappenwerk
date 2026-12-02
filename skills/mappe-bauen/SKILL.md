@@ -10,7 +10,7 @@ Voraussetzung: Onboarding abgeschlossen (`config/status.json`); Ausnahmen sind S
 Eingang: `arbeit/<stelle>/anschreiben.html`, `lebenslauf.html` und `pruefung.md` (Kopfvariante). Ausgang: `fertig/YYYY-MM-DD_Firma_Rolle.pdf` (Probelauf: Präfix `PROBE_`).
 
 ## Design
-Verbindlich ist `basis/design.json` (Wireframe, Kopfvarianten, Reihenfolge, Schriften, Farben, Größen, Ränder, Überschriften, Foto, Anpassungen). Details zu Wireframes in `vorlagen/wireframes.md`, feste Regeln in `vorlagen/design-regeln.md`. Dazu gilt immer:
+Verbindlich ist `basis/design.json` (Wireframe, Kopfvarianten, Reihenfolge, Schriften, Farben, Größen, Ränder, Überschriften, Kopfstil mit Farbband, Dichte, Foto, Anpassungen). Die Richtung (`richtung`) erklärt die Absicht hinter dem Design; bei Zweifelsfällen im Layout gilt die Leitidee. Details zu Wireframes in `vorlagen/wireframes.md`, feste Regeln in `vorlagen/design-regeln.md`. Dazu gilt immer:
 - Schriften nur aus `fonts/` im Ordner, genau die Dateien aus `design.json`, per `@font-face` mit fester `font-weight`. Keine Systemschriften, keine variablen Fonts.
 - Kopf in Anschreiben und Lebenslauf in der Variante aus `pruefung.md` (`portal` oder `email_druck`), in beiden Dokumenten gleich.
 - Anschreiben: genau 1 Seite, ohne Foto. Bei Kopf „voll“ oder „kompakt“: Datum „[Ort], TT.MM.JJJJ“ laut Wireframe. Bei „minimal“: kein Briefkopf und kein Empfängerblock, Kontakt unter dem Namen. Betreff ohne das Wort „Betreff“; kein Fett, keine Aufzählungen im Fließtext; Grußformel ohne Komma, Name darunter.

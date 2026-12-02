@@ -1,6 +1,6 @@
-# Wireframes (Aufbau vor Gestaltung, Grundlage für S5 Teil C)
+# Wireframes (Grundgerüste für die Designrichtungen in S5)
 
-Ein Wireframe legt nur den Aufbau fest: wo was steht, wie viel Kopf es gibt und in welcher Reihenfolge die Abschnitte kommen. Schrift und Farbe kommen erst im nächsten Schritt. Alle Wireframes sind einspaltig und ATS-lesbar.
+Jede Designrichtung in S5 wählt eines dieser Grundgerüste; der Nutzer wählt es zusammen mit dem Entwurf. Ein Wireframe legt nur den Aufbau fest: wo was steht, wie viel Kopf es gibt und in welcher Reihenfolge die Abschnitte kommen. Schrift und Farbe kommen erst im nächsten Schritt. Alle Wireframes sind einspaltig und ATS-lesbar.
 
 Für die Vorschau als graue Blöcke rendern (Name = dunkler Balken, Text = hellgraue Zeilen, Überschriften = mittelgraue kurze Balken, Foto = Rahmen), Lebenslauf Seite 1 und Anschreiben nebeneinander, darunter die Bezeichnung.
 

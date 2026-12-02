@@ -1,6 +1,6 @@
 # Mappenwerk
 
-Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst einmal deine Unterlagen ein und legst Design und Schreibstil fest. Danach bekommst du für jede Stelle, die du auswählst, eine fertige Bewerbungsmappe als PDF (Anschreiben, angepasster Lebenslauf, Anlagen).
+Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst einmal deine Unterlagen ein (einen fertigen Lebenslauf brauchst du nicht) und legst Design und Schreibstil fest. Danach bekommst du für jede Stelle, die du auswählst, eine fertige Bewerbungsmappe als PDF (Anschreiben, angepasster Lebenslauf, Anlagen).
 
 - **Nichts wird automatisch versendet.** Du prüfst jede Mappe und bewirbst dich selbst.
 - **Deine Daten bleiben bei dir.** Alle Unterlagen und Ergebnisse liegen in einem Ordner auf deinem Rechner.
@@ -10,7 +10,7 @@ Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst
 ## Voraussetzungen
 - Claude Desktop (Windows oder macOS)
 - ein bezahlter Claude-Plan (Pro, Max, Team oder Enterprise)
-- empfohlen: der Indeed-Konnektor für die automatische Stellensuche (wird im Onboarding angeboten)
+- empfohlen: der Indeed-Konnektor für die automatische Stellensuche (wird am Ende des Onboardings angeboten, wenn deine erste Mappe steht)
 
 ## Installation (ca. 5 Minuten)
 
@@ -29,11 +29,15 @@ Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst
 2. In Claude Desktop einen neuen Chat öffnen und über **„+“ → „Ordner hinzufügen“** diesen Ordner verbinden.
 3. `/start-mappenwerk` eingeben (oder einfach „Start Mappenwerk“ schreiben).
 
-Claude richtet den Ordner ein und führt dich durch das Onboarding (10 Schritte, ca. 40–60 Minuten):
-Unterlagen → Wissenspool → Zielprofil → Design → Schreibstil → Bauplan fürs Anschreiben → Probelauf → Feinschliff.
+Claude richtet den Ordner ein und führt dich durch das Onboarding (10 Schritte, ca. 45–75 Minuten):
+Unterlagen → Wissenspool und Lebenslauf → Zielprofil → Design → Schreibstil → Bauplan fürs Anschreiben → Probelauf → Feinschliff → Konnektoren.
+
+- **Kein Lebenslauf?** Kein Problem. Claude baut ihn mit dir auf, aus deinen Zeugnissen und anderen Dokumenten und aus deinen Antworten. Alles landet gleichzeitig im Wissenspool.
+- **Design mit Recherche:** Claude recherchiert, was in deinem Zielmarkt (Land, Branche, Rolle, Level) bei Bewerbungsunterlagen üblich und gerade angebracht ist, und schlägt dir drei klar verschiedene, auf dich zugeschnittene Entwürfe vor. Jeder Vorschlag sagt dir, warum er zu dir passt.
+- **Apps erst am Ende:** Ob Indeed, LinkedIn, Gmail, Google Drive oder Trello angebunden werden sollen, fragt Claude erst, wenn deine erste Bewerbung steht.
 Du kannst jederzeit unterbrechen. Im nächsten Chat mit demselben Ordner geht es an derselben Stelle weiter.
 
-**Bereitlegen:** Lebenslauf (PDF, Word oder Text) und mindestens ein Arbeits- oder Abschlusszeugnis. Alles Weitere fragt Claude einzeln ab.
+**Bereitlegen:** deinen Lebenslauf, falls du einen hast (PDF, Word oder Text), und mindestens ein Arbeits- oder Abschlusszeugnis. Ohne Lebenslauf helfen alle Dokumente, aus denen sich deine Stationen ablesen lassen (Zeugnisse, Praktikumsbescheinigungen, LinkedIn-PDF). Alles Weitere fragt Claude einzeln ab.
 
 ## Im Alltag
 - **„Lauf starten“**: Stellen werden gesucht und bewertet, du bekommst eine Auswahlliste und wählst aus.

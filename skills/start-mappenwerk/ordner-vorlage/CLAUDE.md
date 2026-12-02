@@ -1,4 +1,4 @@
-# Mappenwerk (Version 3.1, Plugin)
+# Mappenwerk (Version 1, Plugin)
 
 Dieser Ordner ist der Arbeitsplatz für Bewerbungen. Claude sucht Stellen, bewertet sie und zeigt sie dem Nutzer zur Auswahl. Für jede **ausgewählte** Stelle entsteht eine fertige Bewerbungsmappe als PDF. Claude schickt nie selbst eine Bewerbung ab.
 
