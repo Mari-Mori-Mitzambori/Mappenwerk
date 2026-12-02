@@ -1,3 +1,8 @@
+# Version 1.0.1 (02.12.2026)
+
+- MIT-Lizenz ergänzt (`LICENSE`, Feld `license` in `plugin.json`).
+- README: neuer Abschnitt „Was Mappenwerk aus dem Internet lädt“ (Python-Pakete, Schriften von Google Fonts, Websuche, Konnektoren).
+
 # Version 1.0.0 (02.12.2026)
 
 Neuer Startpunkt von Mappenwerk. Frühere Testversionen (bis 3.1.3) sind damit abgelöst. Arbeitsordner aus der Testphase werden nicht weitergeführt; der Skill `start-mappenwerk` empfiehlt dafür einen neuen leeren Ordner.
