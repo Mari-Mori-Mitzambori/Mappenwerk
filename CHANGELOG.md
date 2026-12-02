@@ -1,3 +1,7 @@
+# Version 3.1.1 (02.12.2026): eindeutiger Startbefehl
+
+- Mappenwerk startet mit „Start Mappenwerk“ (oder `/mappenwerk:start`) statt mit einem bloßen „Start“. So kommt es nicht mehr zu Verwechslungen mit anderen Plugins.
+
 # Version 3.1 (02.12.2026): Mappenwerk als Plugin
 
 - Neuer Name: **Mappenwerk** (vorher Bewerbungs-Agent).

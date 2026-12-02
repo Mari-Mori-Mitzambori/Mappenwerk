@@ -1,6 +1,6 @@
 ---
 name: start
-description: Startet Mappenwerk. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Bei „Start“ und vor jeder Bewerbungsaufgabe nutzen.
+description: Startet Mappenwerk. Richtet den Arbeitsordner ein oder aktualisiert ihn und setzt Onboarding oder Alltag fort. Nutzen bei „Start Mappenwerk“ oder /mappenwerk:start und vor jeder Bewerbungsaufgabe.
 ---
 
 # Start – Arbeitsordner einrichten, aktualisieren, weiterleiten
@@ -34,7 +34,7 @@ Die Vorlage für den Arbeitsordner liegt neben dieser Datei in `ordner-vorlage/`
 1. `CLAUDE.md` im Arbeitsordner lesen und für den Rest des Chats befolgen.
 2. `python3 config/status.py config/status.json zeigen` ausführen (wie in `CLAUDE.md` unter „Arbeitsweise mit dem Ordner“ beschrieben).
 3. Onboarding nicht `abgeschlossen` → Skill `onboarding` beim `aktueller_schritt` fortsetzen.
-4. Onboarding `abgeschlossen` → das tun, worum der Nutzer gebeten hat. Hat er nur „Start“ gesagt: kurz die drei Befehle für den Alltag nennen („Lauf starten“ · Anzeige oder Link schicken · „Ergänze im Pool: …“) und fragen, womit es losgehen soll.
+4. Onboarding `abgeschlossen` → das tun, worum der Nutzer gebeten hat. Hat er nur „Start Mappenwerk“ gesagt: kurz die drei Befehle für den Alltag nennen („Lauf starten“ · Anzeige oder Link schicken · „Ergänze im Pool: …“) und fragen, womit es losgehen soll.
 
 ## Skills dieses Plugins
 - `onboarding`: Ersteinrichtung in 10 Schritten

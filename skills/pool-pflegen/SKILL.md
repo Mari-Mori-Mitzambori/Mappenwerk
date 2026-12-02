@@ -1,6 +1,6 @@
 ---
 name: pool-pflegen
-description: Ergänzt oder korrigiert den Wissenspool („Ergänze im Pool: …“), bewertet betroffene Stellen neu und bereitet Stellen unter der Schwelle für den Abweichungsmodus vor.
+description: "Ergänzt oder korrigiert den Wissenspool („Ergänze im Pool: …“), bewertet betroffene Stellen neu und bereitet Stellen unter der Schwelle für den Abweichungsmodus vor."
 ---
 
 # Pool pflegen

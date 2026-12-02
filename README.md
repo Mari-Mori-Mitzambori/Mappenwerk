@@ -27,7 +27,7 @@ Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst
 ## Loslegen
 1. Auf deinem Rechner einen **leeren Ordner** anlegen, z. B. `Dokumente/Mappenwerk`.
 2. In Claude Desktop einen neuen Chat öffnen und über **„+“ → „Ordner hinzufügen“** diesen Ordner verbinden.
-3. `/mappenwerk:start` eingeben (oder einfach „Start“ schreiben).
+3. `/mappenwerk:start` eingeben (oder einfach „Start Mappenwerk“ schreiben).
 
 Claude richtet den Ordner ein und führt dich durch das Onboarding (10 Schritte, ca. 40–60 Minuten):
 Unterlagen → Wissenspool → Zielprofil → Design → Schreibstil → Bauplan fürs Anschreiben → Probelauf → Feinschliff.
