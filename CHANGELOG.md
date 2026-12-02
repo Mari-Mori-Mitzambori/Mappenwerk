@@ -1,3 +1,8 @@
+# Version 1.0.3 (02.12.2026)
+
+- `start-mappenwerk`: Claude findet den Arbeitsordner selbst oder legt `Dokumente/Mappenwerk` nach Zustimmung an. Ohne Desktop-App gibt es einen klaren Hinweis statt einer Warteschleife. In einen nicht leeren Ordner wird nichts mehr hineinkopiert; Claude schlägt einen Unterordner vor.
+- README: Installationsschritte wie in der deutschen Desktop-App (Plugins → Hinzufügen → Marketplace hinzufügen → Aus einem Repository), neuer Einstieg ohne manuelles Ordneranlegen.
+
 # Version 1.0.2 (02.12.2026)
 
 - `plugin.json`: `displayName` „Mappenwerk“ und `icon` (`./.claude-plugin/icon.png`) eingetragen.

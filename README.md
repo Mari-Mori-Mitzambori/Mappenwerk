@@ -15,19 +15,24 @@ Ein Plugin für Claude, das dich durch den Bewerbungsprozess begleitet: Du gibst
 ## Installation (ca. 5 Minuten)
 
 ### Weg A: über GitHub (empfohlen, mit Updates)
-1. Claude Desktop öffnen → **Customize** → **Plugins** → **Add marketplace**.
-2. Eingeben: `Mari-Mori-Mitzambori/Mappenwerk`
-3. Das Plugin **mappenwerk** installieren.
-4. Optional **Sync automatically** einschalten, dann kommen Verbesserungen von selbst.
+1. Claude Desktop öffnen und links in der Seitenleiste auf **Plugins** klicken.
+2. **Hinzufügen** → **Marketplace hinzufügen** → **Aus einem Repository** wählen.
+3. Eingeben: `Mari-Mori-Mitzambori/Mappenwerk`
+4. Beim Plugin **Mappenwerk** auf **Hinzufügen** klicken.
+
+Updates kommen von selbst, manchmal mit etwas Verzögerung. Welche Version du hast, siehst du unter **Plugins → Mappenwerk** rechts bei „Version“.
 
 ### Weg B: als Datei
-1. `mappenwerk.zip` herunterladen (unter **Releases** oder direkt von mir).
-2. Claude Desktop → **Customize** → **Plugins** → **Upload plugin** → ZIP auswählen.
+1. Die ZIP-Datei von mir bekommen (oder auf GitHub über **Code → Download ZIP** herunterladen).
+2. Claude Desktop → **Plugins** → **Hinzufügen** → Plugin hochladen → ZIP auswählen.
+Bei diesem Weg gibt es keine automatischen Updates. Für eine neue Version lädst du die neue ZIP genauso hoch.
 
 ## Loslegen
-1. Auf deinem Rechner einen **leeren Ordner** anlegen, z. B. `Dokumente/Mappenwerk`.
-2. In Claude Desktop einen neuen Chat öffnen und über **„+“ → „Ordner hinzufügen“** diesen Ordner verbinden.
-3. `/start-mappenwerk` eingeben (oder einfach „Start Mappenwerk“ schreiben).
+1. In Claude Desktop einen neuen Chat öffnen.
+2. `/start-mappenwerk` eingeben (oder einfach „Start Mappenwerk“ schreiben).
+3. Claude fragt, ob es in deinem Ordner „Dokumente“ einen Ordner `Mappenwerk` anlegen darf. Zustimmen, fertig. Lieber einen eigenen Ordner? Dann leg einen leeren Ordner an und verbinde ihn über **„+“ → „Ordner hinzufügen“**.
+
+Mappenwerk braucht beim Einrichten die Desktop-App, weil deine Unterlagen auf deinem Rechner liegen. Danach geht es auch vom Handy aus, solange dein Rechner an ist und die App läuft.
 
 Claude richtet den Ordner ein und führt dich durch das Onboarding (10 Schritte, ca. 45–75 Minuten):
 Unterlagen → Wissenspool und Lebenslauf → Zielprofil → Design → Schreibstil → Bauplan fürs Anschreiben → Probelauf → Feinschliff → Konnektoren.
