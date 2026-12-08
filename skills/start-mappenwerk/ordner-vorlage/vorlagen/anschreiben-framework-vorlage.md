@@ -6,6 +6,8 @@ Stand: [TT.MM.JJJJ] · festgelegt im Onboarding S7 · Änderungen nur auf Wunsch
 
 ## Rahmen
 - Absätze: [3 | 4] · Länge: [230–280] Wörter inkl. Anrede und Gruß
+- Gesamtbild: Das Anschreiben erzählt und begründet, der Lebenslauf trägt Fakten und Zahlen. Keine Kennzahl steht in beiden.
+- Autor-Prinzip: Input des Nutzers ist Inhalt, keine Textvorgabe; formuliert wird im Stil aus `stil.md`.
 - Tonalität: nach `basis/stil.md`
 
 ## Absatz 1 · Einstieg

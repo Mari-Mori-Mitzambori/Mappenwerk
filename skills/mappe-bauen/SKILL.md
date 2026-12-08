@@ -15,6 +15,9 @@ Verbindlich ist `basis/design.json` (Wireframe, Kopfvarianten, Reihenfolge, Schr
 - Kopf in Anschreiben und Lebenslauf in der Variante aus `pruefung.md` (`portal` oder `email_druck`), in beiden Dokumenten gleich.
 - Anschreiben: genau 1 Seite, ohne Foto. Bei Kopf „voll“ oder „kompakt“: Datum „[Ort], TT.MM.JJJJ“ laut Wireframe. Bei „minimal“: kein Briefkopf und kein Empfängerblock, Kontakt unter dem Namen. Betreff ohne das Wort „Betreff“; kein Fett, keine Aufzählungen im Fließtext; Grußformel ohne Komma, Name darunter.
 - Lebenslauf: höchstens 2 Seiten, einspaltig, Abschnitte in der Reihenfolge aus `design.json`; Foto laut `design.json` (fehlt die Datei: ohne Foto); Folgeseiten-Kopfzeile laut `design.json`.
+- Abstände: Stehen in `design.json` unter `abstaende_pt` Werte (z. B. `ueberschrift_oben`, `ueberschrift_unten`, `station`, `stichpunkt`), gelten sie. Lieber Luft als Dichte: Wirkt eine Seite gestaucht, zuerst Abstände prüfen, dann den Seitenumbruch.
+- Stationen nie über den Seitenumbruch trennen (`page-break-inside: avoid`); bleibt Seite 1 dadurch unten frei, ist das in Ordnung.
+- Geschützte Leerzeichen zwischen Zahl und Einheit („1.500&nbsp;€“, „40&nbsp;%“, „3&nbsp;Mio.“), damit nichts getrennt wird.
 - ATS: Kontaktdaten im Seiteninhalt (nicht in `@page`-Rändern), echte Textebene, Lesereihenfolge im HTML gleich der sichtbaren Reihenfolge, übliche Abschnittsnamen.
 
 ## Ablauf
