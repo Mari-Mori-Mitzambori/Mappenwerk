@@ -66,7 +66,7 @@ Sonderfälle: Nennt die Anzeige keine Kann-Anforderungen, werden die 15 Punkte m
 Die Punkte sind eine **Orientierung, kein Urteil**. Einstufung nach den Schwellen in `basis/profil.md` (Standard: ab 75 `empfohlen` · 60–74 `beobachten` · darunter `unter Schwelle`). Gewählt werden kann jede Stelle.
 
 ## 5. Festhalten
-- Für jede bewertete Stelle: `arbeit/<datum>_<firma>_<rolle>/bewertung.md` mit Anzeigentext (Volltext), Unternehmensinfo (Größe, Konzern, Börse, kurz), Punktetabelle, Tabelle Anforderung | Beleg aus dem Pool | Lücke, Du/Sie-Kultur, Ansprechperson (falls genannt), Bewerbungslink, **Bewerbungsweg** (Portal/Formular · E-Mail · unbekannt) und Tonalität (locker · ausgewogen · sachlich) mit kurzer Begründung nach `basis/stil.md`.
+- Für jede bewertete Stelle: `arbeit/<datum>_<firma>_<rolle>/bewertung.md` mit Anzeigentext (Volltext), Unternehmensinfo (Größe, Konzern, Börse, kurz), Punktetabelle, Tabelle Anforderung | Beleg aus dem Pool | Lücke, Du/Sie-Kultur, Ansprechperson (falls genannt), Bewerbungslink, **Werte-Signal** (ja/nein + ein kurzer Fakt: macht das Unternehmen Menschlichkeit, Teamgefühl, Glaube an das eigene Produkt oder Mehrwert für Mensch und Umwelt erkennbar? Nur Hinweis in der Auswahlliste, keine Punkte), **Bewerbungsweg** (Portal/Formular · E-Mail · unbekannt) und Tonalität (locker · ausgewogen · sachlich) mit kurzer Begründung nach `basis/stil.md`.
 - Nie erfinden, was nicht in der Anzeige steht. Fehlt der Volltext: Einstufung `beobachten`, Grund „Volltext fehlt“.
 
 ## 6. Auswahlliste zeigen (Pflicht vor jeder Mappe)

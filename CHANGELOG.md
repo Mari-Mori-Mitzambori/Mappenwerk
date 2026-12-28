@@ -1,3 +1,11 @@
+# Version 1.0.4 (08.12.2026)
+
+- `bewerbung-schreiben`: Werte- und Produktsignal aus der Recherche als Grundlage für „warum diese Stelle“; Autor-Prinzip (Input des Nutzers ist Inhalt, keine Textvorgabe); neue Gesamtbild-Prüfung von Anschreiben und Lebenslauf (keine Kennzahl in beiden); Zeile „Beispielprojekt“ unter einem Stichpunkt; Fettdruck nur als vollständige Aussage; bedingte Lebenslauf-Abschnitte aus `design.json`.
+- `mappe-bauen`: Abstände aus `design.json` (`abstaende_pt`), Stationen nie über den Seitenumbruch trennen, geschützte Leerzeichen zwischen Zahl und Einheit.
+- `stellen-scan`: Werte-Signal je Stelle als Hinweis in der Auswahlliste (ohne Punkte).
+- `aehnlichkeit.py`: Feste Sätze werden vor dem Wortfolgen- und Ähnlichkeitsvergleich herausgenommen. Bisher meldeten zwei aufeinanderfolgende feste Sätze fälschlich einen STOPP.
+- Framework-Vorlage: Gesamtbild und Autor-Prinzip im Rahmen.
+
 # Version 1.0.3 (02.12.2026)
 
 - `start-mappenwerk`: Claude findet den Arbeitsordner selbst oder legt `Dokumente/Mappenwerk` nach Zustimmung an. Ohne Desktop-App gibt es einen klaren Hinweis statt einer Warteschleife. In einen nicht leeren Ordner wird nichts mehr hineinkopiert; Claude schlägt einen Unterordner vor.

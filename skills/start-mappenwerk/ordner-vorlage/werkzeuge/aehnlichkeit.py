@@ -102,11 +102,15 @@ def main():
     benutzt_fest = [s for s in neu_saetze if " ".join(woerter(s)) in fest]
     if len(benutzt_fest) > limit:
         probleme.append(f"{len(benutzt_fest)} feste Sätze benutzt, erlaubt {limit}")
-    wn = woerter(neu)
+    # Feste Sätze vor Wortfolgen- und Ähnlichkeitsvergleich herausnehmen (sonst zählen
+    # Wortfolgen über zwei aufeinanderfolgende feste Sätze hinweg als Treffer; Fix 08.12.2026)
+    def ohne_feste(t_):
+        return " ".join(s for s in saetze(t_) if " ".join(woerter(s)) not in fest)
+    wn = woerter(ohne_feste(neu))
     erster = " ".join(wn[:EINSTIEG_WOERTER])
     for nr, pfad in enumerate(andere):
         alt = brieftext(text_aus(pfad))
-        wa = woerter(alt)
+        wa = woerter(ohne_feste(alt))
         alt_saetze = {" ".join(woerter(s)) for s in saetze(alt)}
         for s in neu_saetze:
             ns = " ".join(woerter(s))

@@ -17,6 +17,7 @@ Eingang: `arbeit/<stelle>/bewertung.md`. Dazu lesen: `CLAUDE.md`, `basis/wissens
 
 ## A. Unternehmen verstehen und Aufhänger finden
 1. Website und Karriereseite kurz recherchieren (Produkt, Mission, Werte, aktuelle Vorhaben, Größe, Konzern, Börse). Nur prüfbare Fakten mit Quelle in `pruefung.md`.
+   - Zusätzlich das **Werte- und Produktsignal** notieren: Aussagen zu Menschlichkeit, Teamzusammenhalt, Glaube an das eigene Produkt oder Mehrwert für Mensch und Umwelt (kurz wörtlich + Quelle). Daraus entsteht die Begründung, warum diese Stelle und dieses Unternehmen. Gibt es kein Signal, in `pruefung.md` vermerken und den Nutzer in der Zusammenfassung darauf hinweisen.
 2. Tonalität aus `bewertung.md` übernehmen; fehlt sie, nach `basis/stil.md` festlegen.
 3. Im Pool unter „Netzwerk“ nach Kontakten zum Unternehmen schauen. Nur Freigegebenes verwenden.
 4. **Aufhänger wählen:** genau ein konkreter Bezug zu dieser Stelle oder Firma (ein Wert, ein Produkt, ein Vorhaben, eine besondere Aufgabe der Anzeige), der zu einer belegten Station, Entscheidung oder Eigenschaft des Nutzers passt. Im Abweichungsmodus ist der Grund des Nutzers der Aufhänger. Der Aufhänger darf in `log/anschreiben-index.json` bei keinem anderen Brief stehen.
@@ -30,7 +31,8 @@ Eingang: `arbeit/<stelle>/bewertung.md`. Dazu lesen: `CLAUDE.md`, `basis/wissens
 6. **Lücken:** je Lücke laut Framework (Brückensatz-Muster aus `stil.md` · weglassen · offen mit Lernplan). Nie Erfahrung behaupten.
 
 ## C. Anschreiben schreiben
-- Aufbau, Absatzanzahl und Länge laut Framework (Standard: 3 Absätze, 230–280 Wörter inklusive Anrede und Gruß; per Skript zählen).
+- Aufbau, Absatzanzahl und Länge laut Framework (ohne Angabe: 3 Absätze, 230–280 Wörter inklusive Anrede und Gruß; per Skript zählen). Das Anschreiben passt immer auf genau 1 Seite.
+- **Autor-Prinzip:** Was der Nutzer an Ideen und Formulierungen liefert, ist Inhalt, keine Textvorgabe. Claude bewertet den Input, setzt ihn passend ein und formuliert im Stil aus `stil.md` neu, statt Sätze zu stapeln.
 - Den Aufhänger im ersten Absatz nach der gewählten Formel einbauen. Nie erklären, was das Unternehmen macht, und die Anzeige nicht nacherzählen.
 - Begriffe der Anzeige aufgreifen, wo sie zu belegten Inhalten passen.
 - Anrede, Gruß, Du/Sie laut `CLAUDE.md`. Betreff = Stellentitel wie in der Anzeige.
@@ -58,11 +60,14 @@ Basis ist `basis/lebenslauf.md`; bei Widerspruch gilt der Pool.
 - Titelzeile: passende Variante aus dem Pool, einzeilig.
 - Profil: 3 Sätze, auf die Stelle zugespitzt, nur belegte Inhalte, nicht wortgleich mit dem Anschreiben.
 - Kompetenzen nach Relevanz für die Anzeige ordnen; nichts Unbelegtes ergänzen.
-- Pro Station höchstens 4 Stichpunkte, relevanteste zuerst; Formulierungen aus dem Pool.
+- Pro Station höchstens 4 Stichpunkte, relevanteste zuerst; Formulierungen aus dem Pool. Ein Projekt darf als eigene Zeile „Beispielprojekt · …“ unter einem Stichpunkt stehen, statt einen eigenen Stichpunkt zu belegen.
+- Fettdruck in Stichpunkten nur, wenn `design.json` ihn vorsieht, und dann nur für einen Bereich, der allein gelesen eine vollständige Aussage ist (nie nur eine Zahl).
+- Abschnitte aus `design.json` → `bedingte_abschnitte` (z. B. Engagement nur bei passendem Branchenbezug) nur aufnehmen, wenn die Bedingung für die Stelle erfüllt ist.
 - Alle Stationen und Daten bleiben stehen. Höchstens 2 Seiten.
 - Was im Pool oder Profil unter „nie verwenden“ steht, bleibt draußen.
 
 ## G. Prüfen und ablegen
+- **Gesamtbild prüfen:** Anschreiben und Lebenslauf nebeneinander lesen, als ein Text aus einem Fluss. Das Anschreiben erzählt und begründet, der Lebenslauf trägt Fakten und Zahlen. Keine Kennzahl steht in beiden; gleiche Fakten nie im selben Wortlaut. Treffer umschreiben und in `pruefung.md` notieren.
 - `arbeit/<stelle>/pruefung.md`: Modus; Tonalität mit Begründung; Aufhänger mit Quelle; Einstiegstyp, Formeln, Kernaussage-Varianten; jede Aussage des Anschreibens mit Belegkürzel; Liste der Aussagen nur mit [AS]; Wortzahl; Ergebnis der Ähnlichkeitsprüfung; Kopfvariante.
 - `anschreiben.html` und `lebenslauf.html` in `arbeit/<stelle>/` (das Layout macht `mappe-bauen`).
 - Eintrag in `log/anschreiben-index.json` anhängen: `datum`, `stelle` (Ordner), `einstiegstyp`, `aufhaenger`, `belege` (Kürzel/Projekte), `kernaussage_varianten` (z. B. `{"K1": "b"}`), `feste_saetze` (Anzahl), `modus`.
