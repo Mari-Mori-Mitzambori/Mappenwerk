@@ -1,0 +1,18 @@
+{
+  "name": "",
+  "adresse": "",
+  "server": "",
+  "port": 993,
+  "ordner": [
+    "INBOX"
+  ],
+  "entwurfsordner": "",
+  "tage_beim_ersten_lauf": 14,
+  "max_mails_pro_lauf": 200,
+  "max_mail_mb": 15,
+  "uhrzeit_abgleich": "09:00",
+  "uhrzeit_entwuerfe": "10:00",
+  "mappen_automatisch": false,
+  "mappen_ab_punkten": 75,
+  "max_mappen_pro_lauf": 5
+}

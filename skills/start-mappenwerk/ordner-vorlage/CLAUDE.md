@@ -2,7 +2,7 @@
 
 Dieser Ordner ist der Arbeitsplatz für Bewerbungen. Claude sucht Stellen, bewertet sie und zeigt sie dem Nutzer zur Auswahl. Für jede **ausgewählte** Stelle entsteht eine fertige Bewerbungsmappe als PDF. Claude schickt nie selbst eine Bewerbung ab.
 
-Die Logik kommt aus dem Plugin `mappenwerk` (Skills `start-mappenwerk`, `onboarding`, `stellen-scan`, `bewerbung-schreiben`, `mappe-bauen`, `pool-pflegen`). Dieser Ordner enthält die Daten des Nutzers und die Werkzeuge. `CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py` und `config/version.txt` werden bei Plugin-Updates vom Skill `start-mappenwerk` überschrieben und nicht von Hand geändert.
+Die Logik kommt aus dem Plugin `mappenwerk` (Skills `start-mappenwerk`, `onboarding`, `stellen-scan`, `bewerbung-schreiben`, `mappe-bauen`, `pool-pflegen`, `postfach`). Dieser Ordner enthält die Daten des Nutzers und die Werkzeuge. `CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py` und `config/version.txt` werden bei Plugin-Updates vom Skill `start-mappenwerk` überschrieben und nicht von Hand geändert.
 
 ## Regel 0: Status prüfen (vor jeder Aufgabe)
 Ist der Arbeitsordner (Standard: `Dokumente/Mappenwerk`) in diesem Chat nicht verbunden: Skill `start-mappenwerk` ausführen. Er fragt den Zugriff auf den Ordner selbst an oder erklärt, wie der Nutzer ihn verbindet.
@@ -35,7 +35,7 @@ Einmal pro Chat zuerst den Skill `start-mappenwerk` des Plugins ausführen (prü
 
 ## Ordner
 - `config/`: `status.json` (Onboarding-Status), `status.py` (Prüfskript), `version.txt` (Version der Systemdateien)
-- `werkzeuge/`: `verlauf.py` (Doppelte, Verlauf), `aehnlichkeit.py` (Abwechslung zwischen Anschreiben), `schrift_laden.py` (freie Schriften nach der Designwahl)
+- `werkzeuge/`: `verlauf.py` (Doppelte, Verlauf), `aehnlichkeit.py` (Abwechslung zwischen Anschreiben), `schrift_laden.py` (freie Schriften nach der Designwahl), `postfach/` (Brücke zu einem E-Mail-Postfach, freiwillig)
 - `basis/`: Profil, Pool, Stil, Framework, Design, Unterlagen
 - `vorlagen/`: Vorlagen für Pool, Profil, Stil, Framework, Design-Regeln, Wireframes, Probestelle, Auswahlliste, Status
 - `eingang/`: Stellenanzeigen, die der Nutzer selbst ablegt (Text, PDF oder Link) oder in den Chat gibt. Chat-Anzeigen speichert Claude selbst (`stellen-scan` 1c). Bearbeitete kommen nach `eingang/erledigt/`.
@@ -43,6 +43,7 @@ Einmal pro Chat zuerst den Skill `start-mappenwerk` des Plugins ausführen (prü
 - `fertig/`: fertige Mappen `YYYY-MM-DD_Firma_Rolle.pdf`
 - `fonts/`: ist bis zur Designwahl **leer**. Danach liegen hier nur die Schriften des gewählten Designs als statische TTF mit Lizenzdatei.
 - `log/verlauf.json`: jede je gesehene Stelle mit Status (nur über `werkzeuge/verlauf.py`)
+- `postfach/`: nur, wenn die Postfach-Brücke eingerichtet ist: Konto und Regeln (`config.json`), geholte Suchmails, Entwürfe, Protokoll. Passwörter stehen nie im Ordner.
 - `log/anschreiben-index.json`: pro Anschreiben Einstiegstyp, Aufhänger und genutzte Belege (für Abwechslung)
 
 ## Schreibregeln (für alle Texte)
@@ -63,7 +64,7 @@ Einmal pro Chat zuerst den Skill `start-mappenwerk` des Plugins ausführen (prü
 - Onboarding und `pool-pflegen`: Rückfragen sind erwünscht, eine Frage nach der anderen, möglichst als Auswahl (AskUserQuestion: höchstens 4 Fragen pro Runde mit je höchstens 4 Optionen; alles Weitere über „Andere“ oder eine nummerierte Liste).
 - `stellen-scan`: keine Rückfragen bis zur Auswahlliste. Die Auswahl selbst trifft **immer der Nutzer**.
 - `bewerbung-schreiben` im Normalfall: keine Rückfragen; was nicht belegt ist, wird weggelassen. Ausnahme ist der **Abweichungsmodus** (Stelle unter der Schwelle vom Nutzer gewählt): Dann 1–3 gezielte Fragen zu Motivation und Lücken, bevor geschrieben wird.
-- Ohne Nutzer (geplanter Lauf): nur suchen, bewerten, Auswahlliste speichern und melden. Keine Mappen.
+- Ohne Nutzer (geplanter Lauf): nur suchen, bewerten, Auswahlliste speichern und melden. Keine Mappen. Ausnahme: Der Nutzer hat für das Postfach automatische Mappen erlaubt (`mappen_automatisch: true` in `postfach/config.json`); dann nach Skill `postfach`, immer nur als Entwurf.
 
 ## Skills
 Alle Skills kommen aus dem Plugin `mappenwerk` (aufrufbar z. B. als `/start-mappenwerk`).
@@ -73,6 +74,7 @@ Alle Skills kommen aus dem Plugin `mappenwerk` (aufrufbar z. B. als `/start-mapp
 - `bewerbung-schreiben`: Anschreiben nach dem Framework und angepasster Lebenslauf
 - `mappe-bauen`: alles zu einer PDF zusammenführen
 - `pool-pflegen`: Wissen ergänzen, neu bewerten, Abweichungsmodus
+- `postfach`: freiwillig, Suchmails aus einem Postfach auswerten, Bewerbungen als Entwurf ablegen
 
 ## Ablauf pro Lauf
 1. `stellen-scan` Schritte 1–5: suchen (oder nur Anzeigen aus `eingang/` bzw. dem Chat), Doppelte mit `werkzeuge/verlauf.py filtern` entfernen, bewerten.

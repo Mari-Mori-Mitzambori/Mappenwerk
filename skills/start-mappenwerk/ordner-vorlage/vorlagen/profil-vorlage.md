@@ -47,6 +47,7 @@
 - E-Mail-Entwürfe: [Gmail/Outlook] | nein
 - Ablage und Kalender: [Google Drive/Google Kalender/OneDrive] | nein
 - Tracker: [Trello/Notion] | nein
+- Postfach-Brücke (Windows, z. B. GMX oder WEB.DE): eingerichtet | nein
 
 ## Nie verwenden
 - [Inhalte, die der Nutzer ausdrücklich ausschließt]

@@ -47,7 +47,7 @@ Hier aufhören.
    - alles in `vorlagen/`
    - `config/status.py`
    - `config/version.txt`
-3. **Nie anfassen:** `basis/`, `arbeit/`, `eingang/`, `fertig/`, `fonts/`, `log/`, `config/status.json`. Das sind die Daten des Nutzers.
+3. **Nie anfassen:** `basis/`, `arbeit/`, `eingang/`, `fertig/`, `fonts/`, `log/`, `postfach/`, `config/status.json`. Das sind die Daten des Nutzers.
 4. Dem Nutzer in einer Zeile sagen: „Mappenwerk auf Version X aktualisiert.“ Ist der Status (`config/status.json`) mit der neuen Version nicht mehr lesbar, nichts selbst umbauen. Dem Nutzer den Fehler nennen und fragen, wie er weitermachen will.
 
 ## 4. Weiterleiten
@@ -62,3 +62,4 @@ Hier aufhören.
 - `bewerbung-schreiben`: Anschreiben nach dem Framework, angepasster Lebenslauf
 - `mappe-bauen`: alles zu einer PDF zusammenführen
 - `pool-pflegen`: Wissen ergänzen, neu bewerten, Abweichungsmodus
+- `postfach`: freiwillig, Suchmails aus einem Postfach auswerten und Bewerbungen als Entwurf ablegen (Windows)
