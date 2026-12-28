@@ -1,3 +1,10 @@
+# Version 1.2.0 (28.12.2026)
+
+- Neuer Skill `postfach` (freiwillig, nur Windows): holt Suchmails der Jobportale per IMAP, auch bei Anbietern ohne Konnektor wie GMX oder WEB.DE, wertet die Stellen aus und legt Bewerbungen als Entwurf im Postfach ab. Nichts wird versendet oder gelöscht.
+- Neue Werkzeuge in `werkzeuge/postfach/`: Brücke für den PC, `mail.py` und Anleitung `LIESMICH.md`. Einstellungen stehen in `postfach/config.json` im Arbeitsordner und bleiben bei Updates erhalten; das Passwort liegt nur verschlüsselt im Windows-Konto.
+- Automatische Mappen sind voreingestellt aus und werden beim Einrichten ausdrücklich abgefragt.
+- Onboarding S10, Profil-Vorlage und README: Hinweis auf die Postfach-Brücke.
+
 # Version 1.1.0 (28.12.2026)
 
 - `pool-pflegen`: neuer Abschnitt „Ausrichtung schärfen“ („Passt meine Richtung?“): Fragerunden zu Lust und Können, Belegen, Selbstbild und Außenbild, rotem Faden und Chancen je Bereich. Das Ergebnis fließt in Profil, Suchbegriffe, Lebenslauf und Pool.

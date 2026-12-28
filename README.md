@@ -50,7 +50,18 @@ Du kannst jederzeit unterbrechen. Im nächsten Chat mit demselben Ordner geht es
 - **„Ergänze im Pool: …“**: neues Wissen festhalten, z. B. ein Projekt oder ein Zertifikat.
 - **„Passt meine Richtung?“**: Claude klärt mit dir in kurzen Fragerunden, was deine Stationen verbindet, wo deine Chancen gut stehen und was dir noch fehlt. Das Ergebnis fließt in Profil, Suchbegriffe und Lebenslauf.
 
+- **„Postfach auswerten“** (freiwillig): Stellen aus den Suchmails der Jobportale holen, siehe unten.
+
 Für jede gewählte Stelle landet die fertige Mappe in `fertig/`.
+
+## Postfach anbinden (freiwillig, Windows)
+Jobportale schicken passende Stellen oft per E-Mail. Mappenwerk kann diese Suchmails täglich auswerten, auch bei Anbietern ohne Claude-Konnektor wie GMX oder WEB.DE:
+
+1. Ein kleines Skript auf deinem PC holt morgens die neuen Mails.
+2. Claude öffnet die Anzeigen, sortiert Doppelte aus, bewertet und zeigt dir die Auswahlliste.
+3. Bei Stellen mit E-Mail-Bewerbung liegt die fertige Mappe danach als **Entwurf** in deinem Postfach. Auf Wunsch entstehen Mappen ab einer Punkteschwelle automatisch; voreingestellt ist das aus.
+
+Das Skript kann nichts versenden und nichts löschen. Dein Passwort bleibt verschlüsselt auf deinem PC und gehört nie in den Chat. Zum Start „Postfach einrichten“ schreiben. Alle Schritte, Einstellungen und Hilfe bei Problemen: [Anleitung](skills/start-mappenwerk/ordner-vorlage/werkzeuge/postfach/LIESMICH.md).
 
 ## Was Mappenwerk aus dem Internet lädt
 Mappenwerk arbeitet mit den Dateien in deinem Ordner. Ein paar Dinge holt es dafür aus dem Netz, und zwar nur diese:
@@ -61,14 +72,15 @@ Mappenwerk arbeitet mit den Dateien in deinem Ordner. Ein paar Dinge holt es daf
 | Schriften (nur frei lizenziert: OFL, Apache, UFL) | Google Fonts, über `raw.githubusercontent.com/google/fonts` (Skript `werkzeuge/schrift_laden.py`) | nach deiner Designwahl (S5) bzw. wenn eine Schrift aus deinem Design fehlt. Die Schriften und ihre Lizenzdateien landen in `fonts/` in deinem Ordner. |
 | Webseiten über die Websuche von Claude | öffentliche Seiten | Recherche zu Gestaltung im Zielmarkt (S5), Original-Link zu einer Stellenanzeige (`stellen-scan`), Website und Karriereseite der Firma für das Anschreiben (`bewerbung-schreiben`). Es werden nur Seiten gelesen, nichts abgeschickt. |
 | Daten aus verbundenen Apps (z. B. Indeed, Gmail, Google Drive, Trello) | über die Konnektoren, die **du** in Claude verbindest | nur, wenn du sie am Ende des Onboarding (S10) oder später ausdrücklich verbunden hast. E-Mails werden nur als Entwurf angelegt, nie gesendet. |
+| Neue E-Mails aus einem Postfach | Mailserver deines Anbieters (IMAP, verschlüsselt), direkt von deinem PC | nur, wenn du die Postfach-Brücke eingerichtet hast. Sie liest neue Mails und legt Entwürfe ab, gesendet oder gelöscht wird nichts. |
 
-Deine Unterlagen werden nirgendwohin hochgeladen. Sie bleiben in deinem Ordner und werden nur zur Bearbeitung in Claude eingelesen.
+Deine Unterlagen werden nirgendwohin hochgeladen, außer du nutzt E-Mail-Entwürfe: Dann liegt die fertige Mappe als Anhang in deinem eigenen Postfach. Sie bleiben in deinem Ordner und werden nur zur Bearbeitung in Claude eingelesen.
 
 ## Was wo liegt
 | Wo | Was |
 |---|---|
 | Plugin | die Logik: Skills für Onboarding, Stellensuche, Anschreiben, Mappe und Wissenspool |
-| dein Ordner | deine Daten: `basis/` (Unterlagen, Wissenspool, Profil, Stil, Design), `log/` (Verlauf), `arbeit/`, `fertig/` |
+| dein Ordner | deine Daten: `basis/` (Unterlagen, Wissenspool, Profil, Stil, Design), `log/` (Verlauf), `arbeit/`, `fertig/`, auf Wunsch `postfach/` |
 
 Bei einem Plugin-Update werden in deinem Ordner nur die Systemdateien erneuert (`CLAUDE.md`, `werkzeuge/`, `vorlagen/`, `config/status.py`). Deine Daten werden nie angefasst.
 
