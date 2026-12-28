@@ -1,3 +1,12 @@
+# Version 1.1.0 (28.12.2026)
+
+- `pool-pflegen`: neuer Abschnitt „Ausrichtung schärfen“ („Passt meine Richtung?“): Fragerunden zu Lust und Können, Belegen, Selbstbild und Außenbild, rotem Faden und Chancen je Bereich. Das Ergebnis fließt in Profil, Suchbegriffe, Lebenslauf und Pool.
+- Onboarding S4: Ausrichtung in ein bis zwei Sätzen, Gehaltsrahmen, Reisebereitschaft, was in der letzten Rolle gefehlt hat, Umgang mit vertraulichen Arbeiten.
+- `bewerbung-schreiben`: Wirkung ehrlich benennen (ersetzt, vermieden, eingespart; Testergebnisse mit Einschränkung; eigener Anteil), Vielseitigkeit nie ohne Zweck, Profil beginnt mit dem Nutzen, kurze Kompetenzbegriffe, optionaler Abschnitt „Tools“.
+- `mappe-bauen`: Kopf mit Foto ohne absolute Platzierung, erweiterte ATS-Textprobe (Name am Anfang, keine zerlegten Überschriften), optionale Anhänge nur mit Zustimmung.
+- `stellen-scan`: Reisen, Gehalt und Arbeitsmodell als Hinweis; keine Vermutungen aus privaten Umständen.
+- Vorlagen: Profil (Ausrichtung, Gehalt, Reisen, optionale Anhänge) und Wissenspool (roter Faden, Vertrauliches, eigener Anteil, „Fürs Gespräch“).
+
 # Version 1.0.4 (08.12.2026)
 
 - `bewerbung-schreiben`: Werte- und Produktsignal aus der Recherche als Grundlage für „warum diese Stelle“; Autor-Prinzip (Input des Nutzers ist Inhalt, keine Textvorgabe); neue Gesamtbild-Prüfung von Anschreiben und Lebenslauf (keine Kennzahl in beiden); Zeile „Beispielprojekt“ unter einem Stichpunkt; Fettdruck nur als vollständige Aussage; bedingte Lebenslauf-Abschnitte aus `design.json`.

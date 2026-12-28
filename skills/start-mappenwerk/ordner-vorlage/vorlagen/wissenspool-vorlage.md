@@ -7,6 +7,8 @@ Zuordnung Quellen: [AZ1] = [Dateiname] · [ES] = [Dateiname] · …
 
 ## Geklärt (verbindlich, Vorrang vor allem)
 - [Entscheidungen aus Widersprüchen und Rückfragen, je mit Datum]
+- Roter Faden (Inhalt, kein fester Satz): [was die Stationen verbindet, mit 2–3 Belegen]
+- Vertraulich: [was nicht gezeigt oder genannt werden darf, was freigegeben ist und von wem]
 
 ## Persönliches
 - Name, Wohnort, Kontakt (Details in basis/profil.md)
@@ -24,8 +26,8 @@ Zuordnung Quellen: [AZ1] = [Dateiname] · [ES] = [Dateiname] · …
 ### [Projektname] (eigene Leistung | Teamleistung „wir“) [Belege]
 - Zeitraum / Rahmen:
 - Ausgangslage:
-- Eigener Anteil:
-- Ergebnis (nur belegte Zahlen):
+- Eigener Anteil (und wer sonst beteiligt war, z. B. Agentur, Team, Betreuung):
+- Ergebnis (nur belegte Zahlen; bei Tests und Studien: unter welchen Bedingungen, was wurde nicht gemessen):
 - Technik/Methoden (als Projekt-Stack, nicht automatisch eigene Kompetenz):
 - Kernaussage (Inhalt, kein fester Satz):
 - Formulierungsvarianten (2, verschieden gebaut):
@@ -54,6 +56,7 @@ Zuordnung Quellen: [AZ1] = [Dateiname] · [ES] = [Dateiname] · …
 ## Motivation
 - Grundmotivation [AS]:
 - Was reizt an den Zielrollen [AS]:
+- Was hat bisher gefehlt [AS] (nie als Kritik in Bewerbungen):
 - Branchenbezüge [AS]:
 
 ## Netzwerk
@@ -64,6 +67,9 @@ Zuordnung Quellen: [AZ1] = [Dateiname] · [ES] = [Dateiname] · …
 
 ## Bekannte Lücken
 - [Anforderungen, die oft vorkommen und nicht belegt sind]
+
+## Fürs Gespräch
+- [heikle Frage, z. B. Wechselgrund, Lücke, eigener Anteil]: [ehrliche Antwort in 1–2 Sätzen]
 
 ## Lebenslauf-Varianten
 - Master: basis/lebenslauf.md

@@ -38,6 +38,8 @@ Eingang: `arbeit/<stelle>/bewertung.md`. Dazu lesen: `CLAUDE.md`, `basis/wissens
 - Anrede, Gruß, Du/Sie laut `CLAUDE.md`. Betreff = Stellentitel wie in der Anzeige.
 - Motivation nur aus dem Pool, aus `abweichung.md` und aus den Unternehmensfakten aus A.
 - „wir“/„ich“ nach der Kennzeichnung im Pool. Zahlen nur wörtlich aus dem Pool.
+- **Wirkung ehrlich benennen:** „ersetzt“, „vermieden“ und „eingespart“ sind verschiedene Aussagen; nur schreiben, was belegt ist. Ergebnisse aus Tests oder Studien als solche kennzeichnen, mit der wichtigsten Einschränkung. War eine Agentur oder ein Team beteiligt, nur den eigenen Anteil als eigenen nennen. Vertrauliches laut Pool bleibt draußen.
+- Vielseitigkeit nie ohne Zweck nennen: Jedes Bild und jede Selbstbeschreibung beantwortet „wofür?“. Einen Richtungswechsel als nächsten Schritt erklären, den bisherigen Bereich nie abwerten.
 - Sperrliste aus `stil.md` beachten. Sprache der Anzeige.
 - **Kopfvariante:** aus dem Bewerbungsweg in `bewertung.md` (Portal/Formular → `kopf.portal`, sonst `kopf.email_druck` aus `design.json`), in `pruefung.md` notieren.
 
@@ -58,8 +60,8 @@ Eingang: `arbeit/<stelle>/bewertung.md`. Dazu lesen: `CLAUDE.md`, `basis/wissens
 Basis ist `basis/lebenslauf.md`; bei Widerspruch gilt der Pool.
 - Abschnitte in der Reihenfolge aus `design.json` (`reihenfolge`); Profil-Abschnitt nur, wenn `profil_abschnitt` = true.
 - Titelzeile: passende Variante aus dem Pool, einzeilig.
-- Profil: 3 Sätze, auf die Stelle zugespitzt, nur belegte Inhalte, nicht wortgleich mit dem Anschreiben.
-- Kompetenzen nach Relevanz für die Anzeige ordnen; nichts Unbelegtes ergänzen.
+- Profil: 3 Sätze, auf die Stelle zugespitzt; Satz 1 sagt, was der Nutzer für Team oder Kunden tut, nicht nur, was er ist; nur belegte Inhalte, nicht wortgleich mit dem Anschreiben.
+- Kompetenzen nach Relevanz für die Anzeige ordnen; nichts Unbelegtes ergänzen. Kurze Begriffe statt ausformulierter Tätigkeiten. Viele Tools stehen besser gesammelt in einem eigenen Abschnitt „Tools“ (höchstens 4 Zeilen, wenn in `design.json` → `reihenfolge` vorgesehen); die Kompetenzen zeigen dann, was jemand kann, die Tools, womit.
 - Pro Station höchstens 4 Stichpunkte, relevanteste zuerst; Formulierungen aus dem Pool. Ein Projekt darf als eigene Zeile „Beispielprojekt · …“ unter einem Stichpunkt stehen, statt einen eigenen Stichpunkt zu belegen.
 - Fettdruck in Stichpunkten nur, wenn `design.json` ihn vorsieht, und dann nur für einen Bereich, der allein gelesen eine vollständige Aussage ist (nie nur eine Zahl).
 - Abschnitte aus `design.json` → `bedingte_abschnitte` (z. B. Engagement nur bei passendem Branchenbezug) nur aufnehmen, wenn die Bedingung für die Stelle erfüllt ist.
