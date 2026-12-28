@@ -6,7 +6,7 @@ Es gibt kein festes Grunddesign. Die drei Entwürfe in S5 sind drei Designrichtu
 - A4, einspaltig. Mehrspaltige Vorlagen werden einspaltig umgesetzt: Seitenleisten-Inhalte (Kontakt, Kompetenzen, Sprachen) wandern als eigene Abschnitte in den Hauptfluss.
 - Eine Label-Spalte (z. B. Zeitraum links neben der Station) ist erlaubt, wenn sie im HTML **vor** dem Inhalt der Zeile steht und als Text markierbar bleibt. Keine Tabellen für das Seitenlayout.
 - Kontaktdaten im Seiteninhalt, nicht in Kopf- oder Fußzeilenbereichen (`@page`-Ränder). Die Folgeseiten-Kopfzeile ist nur eine Wiederholung.
-- Übliche Abschnittsnamen: Profil · Kompetenzen · Berufserfahrung · Ausbildung · Zertifikate · Sprachen · Engagement (englisch: Summary · Skills · Experience · Education · Certifications · Languages · Volunteering).
+- Übliche Abschnittsnamen: Profil · Kompetenzen · Berufserfahrung · Ausbildung · Zertifikate · Sprachen · Engagement, optional Tools (englisch: Summary · Skills · Experience · Education · Certifications · Languages · Volunteering, optional Tools).
 - Keine Icons statt Text, keine Skill-Balken oder Sterne, keine Grafiken mit Text, keine Hintergrundbilder. Farbflächen nur dekorativ und ohne Text darauf.
 - Ränder 0,5–0,75 in; Folgeseiten oben mind. 0,42 in.
 - Fließtext 10–11,5 pt (nie unter 10 pt), Zeilenhöhe 1,35–1,5.
