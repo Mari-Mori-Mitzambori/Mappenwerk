@@ -61,7 +61,7 @@ Volltext abrufen (`get_job_details` bzw. Datei/Link). Muss- und Kann-Anforderung
 | Standort | im Radius oder remote = 10 · sonst 0 |
 | Branche | stark = 10 · mittel = 5 · sonst 0 (laut Profil) |
 
-Sonderfälle: Nennt die Anzeige keine Kann-Anforderungen, werden die 15 Punkte mit dem Anteil der Muss-Anforderungen vergeben. Ist keine Trennung in Muss und Kann erkennbar, gelten alle Anforderungen als Muss. Punkte auf ganze Zahlen runden.
+Sonderfälle: Nennt die Anzeige keine Kann-Anforderungen, werden die 15 Punkte mit dem Anteil der Muss-Anforderungen vergeben. Ist keine Trennung in Muss und Kann erkennbar, gelten alle Anforderungen als Muss. Punkte auf ganze Zahlen runden. Reisen, Gehalt und Arbeitsmodell werden mit dem Profil verglichen und nur als Hinweis genannt. Keine Vermutungen aus privaten Umständen des Nutzers (z. B. Familie, Alter) ableiten.
 
 Die Punkte sind eine **Orientierung, kein Urteil**. Einstufung nach den Schwellen in `basis/profil.md` (Standard: ab 75 `empfohlen` · 60–74 `beobachten` · darunter `unter Schwelle`). Gewählt werden kann jede Stelle.
 

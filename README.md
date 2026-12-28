@@ -48,6 +48,7 @@ Du kannst jederzeit unterbrechen. Im nächsten Chat mit demselben Ordner geht es
 - **„Lauf starten“**: Stellen werden gesucht und bewertet, du bekommst eine Auswahlliste und wählst aus.
 - **Anzeige oder Link in den Chat** (oder als Datei in `eingang/`): Die Stelle wird gesichert und bewertet.
 - **„Ergänze im Pool: …“**: neues Wissen festhalten, z. B. ein Projekt oder ein Zertifikat.
+- **„Passt meine Richtung?“**: Claude klärt mit dir in kurzen Fragerunden, was deine Stationen verbindet, wo deine Chancen gut stehen und was dir noch fehlt. Das Ergebnis fließt in Profil, Suchbegriffe und Lebenslauf.
 
 Für jede gewählte Stelle landet die fertige Mappe in `fertig/`.
 

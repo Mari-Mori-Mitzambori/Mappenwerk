@@ -1,13 +1,13 @@
 ---
 name: pool-pflegen
-description: "Ergänzt oder korrigiert den Wissenspool („Ergänze im Pool: …“), bewertet betroffene Stellen neu und bereitet Stellen unter der Schwelle für den Abweichungsmodus vor."
+description: "Ergänzt oder korrigiert den Wissenspool („Ergänze im Pool: …“), bewertet betroffene Stellen neu, bereitet Stellen unter der Schwelle für den Abweichungsmodus vor und schärft die berufliche Ausrichtung („Passt meine Richtung?“)."
 ---
 
 # Pool pflegen
 
 Voraussetzung: Onboarding abgeschlossen; während des Onboardings nur innerhalb von S4 und S9 verwenden.
 
-Auslöser: „Ergänze im Pool: …“, neue Datei in `basis/unterlagen/`, Antwort auf eine Lücken-Frage, Wahl einer Stelle unter der Schwelle, Feinschliff im Onboarding.
+Auslöser: „Ergänze im Pool: …“, neue Datei in `basis/unterlagen/`, Antwort auf eine Lücken-Frage, Wahl einer Stelle unter der Schwelle, Feinschliff im Onboarding, Fragen zur eigenen Ausrichtung („Passt meine Richtung?“, „Wie sind meine Chancen?“).
 
 ## 1. Neues Wissen aufnehmen
 1. Aussage in den passenden Abschnitt von `basis/wissenspool.md` einordnen (Werdegang, Projekt, Kompetenz, Soft Skill, Persönlichkeit, Motivation, Netzwerk …).
@@ -36,5 +36,15 @@ Die Punktzahl ist eine Orientierung. Der Nutzer darf jede Stelle wählen. Dann m
 4. Im Verlauf: Status `gewaehlt`, `grund` mit Punktzahl, Lücken und der Begründung des Nutzers.
 5. `bewerbung-schreiben` im Abweichungsmodus und danach `mappe-bauen` ausführen; Status danach `mappe (manuell)`. In der Zusammenfassung die offenen Lücken und den gewählten Umgang nennen.
 
-## 4. Abschluss
+## 4. Ausrichtung schärfen (Coaching, auf Wunsch)
+Ziel: ein klares Bild, wofür ein Arbeitgeber den Nutzer holen soll. Kurze Fragerunden, möglichst als Auswahl, freie Antwort immer möglich.
+1. **Ausgangslage:** Zielrollen, Pool und bisherige Bewerbungen lesen. Zuerst sagen, was schon klar ist, dann nur fragen, was fehlt.
+2. **Lust und Können:** Bei welcher Arbeit war der Nutzer richtig gut und hatte auch Lust darauf? Was hat in der letzten Rolle gefehlt? Rahmen klären: Arbeitsmodell, Region, Reisen, Gehalt.
+3. **Belege statt Eigenschaften:** je Station ein Vorher und Nachher, der eigene Anteil und wer sonst beteiligt war. Einträge nach Schritt 1.
+4. **Selbstbild und Außenbild:** gegenüberstellen, was der Nutzer von sich aus nennt und was die Unterlagen zeigen. Starke Belege, die er weglässt, ausdrücklich ansprechen. Sagen, worauf sich das Bild stützt und was nur Vermutung ist.
+5. **Roter Faden:** in ein bis zwei Sätzen, was die Stationen verbindet. Test: Beantwortet der Satz „wofür?“? „Vielseitig“ allein reicht nicht. Der bisherige Bereich wird als Bindeglied erklärt, nie abgewertet.
+6. **Chancen je Bereich:** 3–5 Bereiche mit gut · mittel · schwer und Begründung aus aktuellen Anzeigen. Als Einschätzung kennzeichnen, Datenbasis und Datum nennen, keine Prozentzahlen erfinden.
+7. **Übernehmen:** Entscheidungen mit Datum unter „Geklärt“; Ausrichtung, Zielrollen und Suchbegriffe in `basis/profil.md`; Profil und Bausteine in `basis/lebenslauf.md`; heikle Fragen mit ehrlicher Antwort im Pool unter „Fürs Gespräch“. Alte Fassungen vorher nach `_archiv/<datum>/` kopieren. Danach offene Stellen nach Abschnitt 2 neu bewerten.
+
+## 5. Abschluss
 Kurze Rückmeldung: was ergänzt wurde (1–3 Zeilen), welche Stellen neu bewertet wurden (alt → neu), welche Mappen entstanden sind.

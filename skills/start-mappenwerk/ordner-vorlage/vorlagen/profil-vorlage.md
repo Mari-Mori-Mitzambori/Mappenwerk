@@ -9,10 +9,13 @@
 - Foto: basis/unterlagen/[Datei] | kein Foto
 
 ## Zielprofil
+- Ausrichtung (1–2 Sätze: was die Stationen verbindet und wofür ein Arbeitgeber dich holen soll):
 - Rollen, Priorität 1:
 - Rollen, Priorität 2:
 - Level: [Einstieg · Professional · Senior · Lead]
 - Arbeitsmodell: [Vollzeit · Teilzeit möglich · Befristung möglich]
+- Gehalt (optional):
+- Reisen: [ja, gern · gelegentlich · nein]
 - Region: [Ort] und Umgebung (bis ca. [N] km) · remote in [Land]: ja/nein
 - Ausschluss (Titel/Rollen/Branchen/Unternehmensarten):
 - Sprache der Bewerbungen: Deutsch · Englisch, wenn Anzeige englisch
@@ -34,6 +37,9 @@
 ## Anhänge (Reihenfolge in der Mappe, unverändert angehängt)
 1. basis/unterlagen/[Datei].pdf
 2. …
+
+## Optionale Anhänge (nur auf Nachfrage oder bei passenden Stellen)
+- [z. B. einseitige Projektübersicht, Platz direkt nach dem Lebenslauf]
 
 ## Konnektoren (Stand aus S10; bis dahin „noch nicht abgefragt“)
 - Indeed: verbunden | gewünscht, noch nicht verbunden | nein
